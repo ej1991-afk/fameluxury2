@@ -42,6 +42,298 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "first-time-supercar-rental-dubai",
+    title: "First-Time Supercar Rental in Dubai",
+    excerpt:
+      "What to expect on a first self-drive Ferrari, Lamborghini, or Porsche hire in Dubai: documents, age, handover, and which Fame Luxury car to book.",
+    category: "rental-advice",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    readTime: 7,
+    image: "/blog/first-time-supercar-rental-dubai.webp",
+    imageAlt: "Red Ferrari F8 Tributo rental for a first supercar drive in Dubai",
+    relatedCarSlugs: [
+      "ferrari-f8-tributo-red",
+      "lamborghini-huracan-evo-coupe-red",
+      "porsche-911-gt3-black-matte",
+    ],
+    featured: false,
+    keywords: [
+      "first time supercar rental Dubai",
+      "rent a Ferrari Dubai first time",
+      "self drive supercar Dubai",
+      "how to rent a Lamborghini in Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "A first supercar rental in Dubai is usually a self-drive Ferrari, Lamborghini, or Porsche for a day or a weekend, not a sales test drive. Fame Luxury hands the car over at a hotel, villa, or DXB. You drive it. You return it. The rest of this guide is what first-time renters actually ask on WhatsApp before they book.",
+      },
+      {
+        type: "h2",
+        text: "Who can drive",
+      },
+      {
+        type: "ul",
+        items: [
+          "Driver age is 25+ on the supercars.",
+          "Bring your passport, driving licence, and an International Driving Permit when the licence is not in English.",
+          "Only named drivers on the agreement may drive. Add a second driver before handover, not after.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Which car to book first",
+      },
+      {
+        type: "p",
+        text: "Pick the car for the roads you will actually use. Sheikh Zayed Road, Marina, and hotel valet are easier in a Ferrari F8 Tributo or a Huracán EVO Coupe than in a track-focused GT3. Open-top weather from October to April favours the Huracán EVO Spyder. If you need five seats, the first “supercar” booking should be an Urus, not a two-seater.",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ferrari F8 Tributo Red — from AED 2,500 a day. The usual first Ferrari.",
+          "Huracán EVO Coupe Red — from AED 2,200 a day. Same V10 as the Spyder with a fixed roof.",
+          "Huracán EVO Spyder Blue or Black — from AED 2,600 a day when the roof should come down.",
+          "Porsche 911 GT3 — from AED 2,500 a day when you want a manual-feeling sports car, not a Lamborghini silhouette.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Handover, Salik, and the first hour",
+      },
+      {
+        type: "p",
+        text: "Share the hotel pin or DXB terminal and arrival time. At handover we walk through the roof, cameras, drive modes, and fuel. Salik is billed after the hire, usually AED 4 a crossing. Speed cameras are automatic. Urban limits are commonly 60–80 km/h; Sheikh Zayed Road is often 100–120 km/h depending on the section. The first hour should be a calm Marina or Jumeirah loop, not a launch-control video.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm in the quote",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, pickup area, and whether you need DXB delivery.",
+          "Mileage, fuel, and excess on that specific car.",
+          "No-deposit terms apply to the Urus, G63, and Yukon Denali — not to the Ferrari, Huracán, GT3, or Brabus.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can a tourist rent a supercar in Dubai?",
+            answer:
+              "Yes, as a self-drive hire. You need a valid licence, passport, and an International Driving Permit when the licence is not in English. Driver age is 25+ for the Ferrari, Lamborghini, Porsche, and Brabus cars.",
+          },
+          {
+            question: "Which Fame Luxury car is best for a first supercar rental?",
+            answer:
+              "Most first-time bookings are the Ferrari F8 Tributo from AED 2,500 a day or the Huracán EVO Coupe from AED 2,200 a day. Choose the Spyder if you want the roof down, or an Urus if you need five seats.",
+          },
+          {
+            question: "Do I need a chauffeur for a first supercar hire?",
+            answer:
+              "No. Fame Luxury is a self-drive fleet. A concierge handover at the hotel or DXB is included in the booking process. Ask on WhatsApp if you also need a chauffeur through a partner.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "lamborghini-huracan-evo-spyder-rental-dubai",
+    title: "Lamborghini Huracán EVO Spyder Rental in Dubai",
+    excerpt:
+      "Rent a Huracán EVO Spyder in Dubai from AED 2,600 a day. Blue and black convertibles, hotel or DXB delivery, and when to book the Coupe instead.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    readTime: 6,
+    image: "/blog/lamborghini-huracan-evo-spyder-rental-dubai.webp",
+    imageAlt: "Blue Lamborghini Huracán EVO Spyder convertible rental in Dubai",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "lamborghini-huracan-evo-spyder-black",
+      "lamborghini-huracan-evo-coupe-red",
+    ],
+    featured: false,
+    keywords: [
+      "Lamborghini Spyder rental Dubai",
+      "Huracán EVO Spyder rental Dubai",
+      "rent Lamborghini convertible Dubai",
+      "open top Lamborghini hire Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "The Huracán EVO Spyder is the open-top V10 on the Fame Luxury fleet. There are two: Blu Eleos and Nero. Each uses a 5.2-litre naturally aspirated V10 with 610 hp, all-wheel drive, and a 7-speed DCT. 0–100 km/h is 3.5 seconds. Self-drive rental starts from AED 2,600 a day. This is a rental, not a sale — book the colour that is free for your dates.",
+      },
+      {
+        type: "h2",
+        text: "Blue or black",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Spyder Blue — the brighter car for Palm Jumeirah, Marina, and winter daylight photos.",
+          "Huracán EVO Spyder Black — the same car in Nero for evening Downtown and DIFC.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Rate, seats, and performance are the same. Two seats. Roof down for the coast, roof up for Sheikh Zayed Road in summer.",
+      },
+      {
+        type: "h2",
+        text: "Spyder or Coupe",
+      },
+      {
+        type: "p",
+        text: "Book the Spyder from October to April, or any evening drive along Jumeirah. Book the Huracán EVO Coupe Red from AED 2,200 a day when you want the same V10 with a fixed roof, a lower rate, and less sun on the interior. The Coupe is also the quieter choice for a week of hotel hopping in August.",
+      },
+      {
+        type: "h2",
+        text: "When the Spyder is the wrong car",
+      },
+      {
+        type: "ul",
+        items: [
+          "Five passengers — that booking is an Urus or G63, not a two-seat Lamborghini.",
+          "Airport luggage for a family — the Yukon Denali from AED 1,000 a day.",
+          "You want a Ferrari badge — the F8 Tributo from AED 2,500 a day.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you book",
+      },
+      {
+        type: "ul",
+        items: [
+          "Driver age is 25+ for the Spyder.",
+          "Passport, driving licence, and an International Driving Permit when your licence is not in English.",
+          "Hotel, villa, or DXB delivery. Share the pin and arrival time.",
+          "Ask for a roof demonstration at handover. Mileage and fuel are in the WhatsApp quote.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Lamborghini Spyder to rent in Dubai?",
+            answer:
+              "Both Huracán EVO Spyders on the Fame Luxury fleet start from AED 2,600 per day. Dates, mileage, and delivery can change the quote.",
+          },
+          {
+            question: "Can I rent a convertible Lamborghini at Dubai Airport?",
+            answer:
+              "Yes. Request DXB delivery on WhatsApp and share the terminal and landing time. Return is usually the same area or Al Quoz.",
+          },
+          {
+            question: "Is the Spyder cheaper than the Coupe?",
+            answer:
+              "No. The Spyder starts from AED 2,600 a day. The Huracán EVO Coupe Red starts from AED 2,200 a day.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "luxury-car-photoshoot-rental-dubai",
+    title: "Luxury Car Rental for Photoshoots in Dubai",
+    excerpt:
+      "Book a self-drive Urus, G63, Spyder, or Ferrari as a Dubai photoshoot car. Best locations, winter light, and what to tell Fame Luxury before the set.",
+    category: "lifestyle",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-23",
+    updatedAt: "2026-11-23",
+    readTime: 6,
+    image: "/blog/luxury-car-photoshoot-rental-dubai.webp",
+    imageAlt: "Silver Lamborghini Urus rental for a Dubai photoshoot",
+    relatedCarSlugs: [
+      "lamborghini-urus-silver-2022",
+      "mercedes-g63-white",
+      "lamborghini-huracan-evo-spyder-blue",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car photoshoot Dubai",
+      "Instagram car rental Dubai",
+      "content creator car hire Dubai",
+      "photoshoot Lamborghini rental Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Most Fame Luxury photoshoot bookings are a half-day or full-day self-drive, not a studio prop. The car is a real rental: Urus, G63, Spyder, Ferrari, or Brabus. You collect it, drive the locations, and return it. Permits, drones, and road closures are the photographer’s job — we supply the car and the handover.",
+      },
+      {
+        type: "h2",
+        text: "Which car photographs well",
+      },
+      {
+        type: "ul",
+        items: [
+          "Urus Silver — five seats, room for a kit bag, from AED 2,200 a day, no-deposit terms.",
+          "G63 White — the brightest G-Wagen for Palm and wedding-adjacent portraits, from AED 1,500 a day, no-deposit.",
+          "Huracán EVO Spyder Blue — open-top V10 from AED 2,600 a day for golden-hour Marina shots.",
+          "Ferrari F8 Tributo Red — from AED 2,500 a day when the brief is a two-seat supercar.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Locations that actually work",
+      },
+      {
+        type: "p",
+        text: "Hotel porte-cochères, Palm Jumeirah, Jumeirah Beach Road, and DIFC are the usual loops. Mall valet is easier than street parking for a low Ferrari or Spyder. Desert tracks and private beaches need permission. Do not stop in the middle of Sheikh Zayed Road for a photo — cameras and patrols will end the shoot.",
+      },
+      {
+        type: "h2",
+        text: "Winter light and booking window",
+      },
+      {
+        type: "p",
+        text: "October to April is the photoshoot season. Sunrise and the last hour before sunset are the cleanest light. Weekend dates in November–February go first. Share the call time, the hotel or villa pin, and whether you need a second driver for the photographer.",
+      },
+      {
+        type: "h2",
+        text: "What to put in the WhatsApp enquiry",
+      },
+      {
+        type: "ul",
+        items: [
+          "Date, call time, and whether it is a half day or 24 hours.",
+          "Colour preference and whether you need five seats for talent.",
+          "Pickup at a studio, hotel, or DXB.",
+          "If the car will be on a closed set, say so — public-road hire still follows Dubai traffic rules.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can I rent a Lamborghini just for an Instagram shoot in Dubai?",
+            answer:
+              "Yes. It is a normal self-drive hire. The Urus, Spyder, and Ferrari are the usual photoshoot cars. Book the hours you need and return the car as agreed.",
+          },
+          {
+            question: "Do I need a filming permit to photograph a rental car?",
+            answer:
+              "Street snapshots on public roads are common. Commercial productions, drones, and private venues can need permits. Fame Luxury supplies the car; the production arranges location permission.",
+          },
+          {
+            question: "Which no-deposit car is best for a Dubai photoshoot?",
+            answer:
+              "The Urus from AED 2,200 a day and the G63 from AED 1,500 a day are no-deposit cars. Confirm the terms in the quote. The Spyder and Ferrari are not no-deposit.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "mercedes-g63-rental-dubai",
     title: "Mercedes-Benz G63 Rental in Dubai",
     excerpt:
