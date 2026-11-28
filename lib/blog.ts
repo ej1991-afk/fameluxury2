@@ -42,6 +42,277 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "palm-jumeirah-luxury-car-rental",
+    title: "Luxury Car Rental on Palm Jumeirah",
+    excerpt:
+      "Hotel and villa handover on Palm Jumeirah: silver Urus, white G63, and Huracán Spyder from Fame Luxury, plus the routes that actually work on the crescent.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-11-28",
+    readTime: 6,
+    image: "/blog/palm-jumeirah-luxury-car-rental.webp",
+    imageAlt: "Silver Lamborghini Urus rental on a Palm Jumeirah handover",
+    relatedCarSlugs: [
+      "lamborghini-urus-silver-2022",
+      "mercedes-g63-white",
+      "lamborghini-huracan-evo-spyder-blue",
+    ],
+    featured: false,
+    keywords: [
+      "Palm Jumeirah luxury car rental",
+      "Atlantis hotel car delivery Dubai",
+      "rent Lamborghini Palm Jumeirah",
+      "G63 rental Palm Jumeirah",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Palm Jumeirah is a delivery zone, not a showroom. Fame Luxury hands over a self-drive Urus, G63, or Huracán Spyder at Atlantis, a resort hotel, or a villa on the fronds. You drive the crescent. You return the car. The trunk and trunk-road cameras are the part first-time guests underestimate.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for the Palm",
+      },
+      {
+        type: "ul",
+        items: [
+          "Urus Silver — five seats, hotel valet height, from AED 2,200 a day, no-deposit terms.",
+          "G63 White — the usual wedding and villa arrival car, from AED 1,500 a day, no-deposit.",
+          "Huracán EVO Spyder Blue — open-top from AED 2,600 a day for winter golden hour on the crescent. Two seats only.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Routes that work",
+      },
+      {
+        type: "p",
+        text: "The trunk in, the crescent, The Pointe, and back to the hotel is the clean loop. Atlantis valet is easier than hunting a street bay in a low Spyder. Do not stop in the middle of the trunk for a photo. Speed cameras are automatic; the posted limit on the Palm is usually 60–80 km/h. Evening light from October to April is the reason people book the Spyder here.",
+      },
+      {
+        type: "h2",
+        text: "Handover",
+      },
+      {
+        type: "p",
+        text: "Share the hotel name, villa pin, and arrival time on WhatsApp. If you are checking into Atlantis or a frond villa after DXB, say so — we can meet at the hotel instead of the airport. Return is usually the same pin or Al Quoz.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm in the quote",
+      },
+      {
+        type: "ul",
+        items: [
+          "Driver age is 25+ for the Spyder and 21+ on selected SUVs — confirm the car.",
+          "Passport, licence, and an International Driving Permit when the licence is not in English.",
+          "Whether you need five seats or an open roof.",
+          "Mileage, fuel, and Salik. Salik is billed after the hire, usually AED 4 a crossing.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a luxury car to Atlantis The Palm?",
+            answer:
+              "Yes. Share the hotel and arrival time on WhatsApp. Villa pins on the fronds are the same process.",
+          },
+          {
+            question: "Which car is best for Palm Jumeirah photos?",
+            answer:
+              "The white G63 from AED 1,500 a day and the silver Urus from AED 2,200 a day are the usual villa and hotel cars. Book the Huracán EVO Spyder from AED 2,600 a day if the roof should be down.",
+          },
+          {
+            question: "Is Palm delivery extra?",
+            answer:
+              "Dubai hotel and villa handover is included in the usual booking. Confirm the pin and time in the quote before you pay.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "brabus-g-class-rental-dubai",
+    title: "Brabus G-Class Rental in Dubai",
+    excerpt:
+      "Rent the Brabus G-Class Blue / Black Carbon in Dubai from AED 1,800 a day. 800 hp, five seats, and when to step up to the Rocket 900.",
+    category: "guides",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-11-28",
+    readTime: 6,
+    image: "/blog/brabus-g-class-rental-dubai.webp",
+    imageAlt: "Blue and black carbon Brabus G-Class rental in Dubai",
+    relatedCarSlugs: [
+      "brabus-g-blue-carbon",
+      "brabus-rocket-900-gray",
+      "mercedes-g63-white",
+    ],
+    featured: false,
+    keywords: [
+      "Brabus G-Class rental Dubai",
+      "Brabus G800 rental Dubai",
+      "rent Brabus G-Wagen Dubai",
+      "Brabus Widestar hire Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "The Brabus G-Class on the Fame Luxury fleet is the blue and black carbon Widestar. It is an 800 hp, 4.0-litre twin-turbo V8, all-wheel drive, five seats, 9-speed automatic. 0–100 km/h is 4.1 seconds. Self-drive rental starts from AED 1,800 a day. This is a rental, not a sale.",
+      },
+      {
+        type: "h2",
+        text: "G63, Brabus G-Class, or Rocket 900",
+      },
+      {
+        type: "ul",
+        items: [
+          "Mercedes-Benz G63 — from AED 1,500 a day, no-deposit, six colours. The right booking if you want the G-Wagen shape without Brabus money.",
+          "Brabus G-Class Blue / Black Carbon — from AED 1,800 a day. Wider body, 800 hp, the usual Brabus request.",
+          "Brabus Rocket 900 Gray — from AED 2,000 a day. 900 hp when the brief is the loudest G-Wagen in the fleet.",
+        ],
+      },
+      {
+        type: "p",
+        text: "None of the Brabus cars are no-deposit. The G63, Urus, and Yukon Denali are. Confirm excess and mileage in the WhatsApp quote.",
+      },
+      {
+        type: "h2",
+        text: "When the Brabus G-Class is the right car",
+      },
+      {
+        type: "p",
+        text: "Book it for five seats, hotel valet, Downtown, DIFC, and Palm arrivals when a two-seat Ferrari is the wrong tool. It is the wrong car for seven passengers — that is the Yukon Denali from AED 1,000 a day. It is also the wrong car if you only wanted a factory G63 colour at AED 1,500.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you book",
+      },
+      {
+        type: "ul",
+        items: [
+          "Driver age is 25+ for the Brabus G-Class.",
+          "Passport, driving licence, and an International Driving Permit when the licence is not in English.",
+          "Hotel, villa, or DXB delivery. Share the pin and arrival time.",
+          "Mileage, fuel, and that this car is not a no-deposit hire.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Brabus G-Class to rent in Dubai?",
+            answer:
+              "The Brabus G-Class Blue / Black Carbon starts from AED 1,800 per day. The Rocket 900 starts from AED 2,000 per day. Dates and mileage can change the quote.",
+          },
+          {
+            question: "Is the Brabus G-Class a no-deposit rental?",
+            answer:
+              "No. No-deposit terms apply to the G63, Urus, and Yukon Denali. Confirm the excess for the Brabus in the WhatsApp quote.",
+          },
+          {
+            question: "Can you deliver a Brabus to a hotel or DXB?",
+            answer:
+              "Yes. Share the hotel, villa, or terminal and the arrival time. Return is usually the same area or Al Quoz.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "ferrari-vs-lamborghini-rental-dubai",
+    title: "Ferrari vs Lamborghini Rental in Dubai",
+    excerpt:
+      "F8 Tributo from AED 2,500, Huracán EVO Coupe from AED 2,200, Spyder from AED 2,600, Urus from AED 2,200 — which badge to book on the Fame Luxury fleet.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-11-28",
+    updatedAt: "2026-11-28",
+    readTime: 7,
+    image: "/blog/ferrari-vs-lamborghini-rental-dubai.webp",
+    imageAlt: "Red Ferrari F8 Tributo rental compared with Lamborghini hire in Dubai",
+    relatedCarSlugs: [
+      "ferrari-f8-tributo-red",
+      "lamborghini-huracan-evo-coupe-red",
+      "lamborghini-huracan-evo-spyder-blue",
+    ],
+    featured: false,
+    keywords: [
+      "Ferrari vs Lamborghini rental Dubai",
+      "rent Ferrari or Lamborghini Dubai",
+      "F8 Tributo vs Huracán Dubai",
+      "Lamborghini Urus vs Ferrari hire",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "On this fleet the Ferrari is one car: the F8 Tributo, from AED 2,500 a day. The Lamborghinis are the Huracán EVO Coupe from AED 2,200, the Huracán EVO Spyders from AED 2,600, and the Urus from AED 2,200. Pick the badge for seats, roof, and the roads you will actually use — not a magazine ranking.",
+      },
+      {
+        type: "h2",
+        text: "Two seats: F8 or Huracán",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ferrari F8 Tributo Red — 720 hp, 2.9 seconds to 100 km/h, rear-wheel drive, from AED 2,500 a day. The usual first Ferrari.",
+          "Huracán EVO Coupe Red — 610 hp V10, all-wheel drive, from AED 2,200 a day. Lower rate, fixed roof, AWD for Sheikh Zayed Road in the wet.",
+          "Huracán EVO Spyder Blue or Black — the same V10 with the roof down, from AED 2,600 a day, October to April.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Five seats: there is no Ferrari",
+      },
+      {
+        type: "p",
+        text: "If you need luggage and passengers, the Lamborghini on this fleet is the Urus — gray, silver, or black, from AED 2,200 a day, no-deposit terms. The F8 and both Huracáns are two-seaters. A family booking that starts as “Ferrari or Lamborghini” usually ends as an Urus or a G63.",
+      },
+      {
+        type: "h2",
+        text: "Which one for a first day",
+      },
+      {
+        type: "p",
+        text: "Hotel valet and Marina loops are easier in the F8 or the Huracán Coupe than in a track-focused GT3. Book the Spyder when the roof is the point. Book the Urus when someone in the group will not fit. Driver age is 25+ on all of these except where the quote says otherwise for an SUV.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you book",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel or DXB pin, and whether you need two seats or five.",
+          "The Ferrari, Huracán, and Spyder are not no-deposit cars. The Urus is.",
+          "Mileage, fuel, and Salik in the WhatsApp quote.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Is a Ferrari more expensive to rent than a Lamborghini in Dubai?",
+            answer:
+              "On this fleet the F8 Tributo starts from AED 2,500 a day. The Huracán EVO Coupe starts from AED 2,200 and the Spyder from AED 2,600. The Urus starts from AED 2,200.",
+          },
+          {
+            question: "Ferrari or Lamborghini for a first supercar rental in Dubai?",
+            answer:
+              "Most first two-seat bookings are the F8 Tributo or the Huracán EVO Coupe. Choose the Spyder if you want the roof down, or an Urus if you need five seats.",
+          },
+          {
+            question: "Can I rent both a Ferrari and a Lamborghini in one trip?",
+            answer:
+              "Yes, as two separate self-drive hires if both cars are free. Share the dates on WhatsApp and the concierge will check availability.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "first-time-supercar-rental-dubai",
     title: "First-Time Supercar Rental in Dubai",
     excerpt:
