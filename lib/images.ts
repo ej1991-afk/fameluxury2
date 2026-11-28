@@ -30,25 +30,26 @@ export const heroImage = isCloudinaryEnabled()
   ? cloudinaryPublicId("hero")
   : "/hero.webp";
 
-/** Gold-strip studio shots with plates removed. */
+/** Champagne studio shots with plates removed. */
 const carImageFileSlugs: Record<string, string> = {
-  "lamborghini-huracan-evo-spyder-blue": "lamborghini-huracan-evo-spyder-blue-noplate",
-  "lamborghini-huracan-evo-spyder-black": "lamborghini-huracan-evo-spyder-black-noplate",
-  "lamborghini-huracan-evo-coupe-red": "lamborghini-huracan-evo-coupe-red-noplate",
-  "lamborghini-urus-gray-2021": "lamborghini-urus-gray-2021-noplate",
-  "lamborghini-urus-silver-2022": "lamborghini-urus-silver-2022-noplate",
-  "lamborghini-urus-black-2021": "lamborghini-urus-black-2021-noplate",
-  "mercedes-g63-black-matte": "mercedes-g63-black-matte-noplate",
-  "mercedes-g63-black": "mercedes-g63-black-noplate",
-  "mercedes-g63-matte-black": "mercedes-g63-matte-black-noplate",
-  "mercedes-g63-gray": "mercedes-g63-gray-noplate",
-  "mercedes-g63-gray-matte": "mercedes-g63-gray-matte-noplate",
-  "mercedes-g63-white": "mercedes-g63-white-noplate",
-  "brabus-g-blue-carbon": "brabus-g-blue-carbon-noplate",
-  "brabus-rocket-900-gray": "brabus-rocket-900-gray-noplate",
-  "porsche-911-gt3-black-matte": "porsche-911-gt3-black-matte-noplate",
-  "ferrari-f8-tributo-red": "ferrari-f8-tributo-red-noplate",
-  "gmc-yukon-denali-black": "gmc-yukon-denali-black-noplate",
+  "lamborghini-huracan-evo-spyder-blue": "lamborghini-huracan-evo-spyder-blue-champagne",
+  "lamborghini-huracan-evo-spyder-black": "lamborghini-huracan-evo-spyder-black-champagne",
+  "lamborghini-huracan-evo-coupe-red": "lamborghini-huracan-evo-coupe-red-champagne",
+  "lamborghini-urus-gray-2021": "lamborghini-urus-gray-2021-champagne",
+  "lamborghini-urus-silver-2022": "lamborghini-urus-silver-2022-champagne",
+  "lamborghini-urus-black-2021": "lamborghini-urus-black-2021-champagne",
+  "mercedes-g63-black-matte": "mercedes-g63-black-matte-champagne",
+  "mercedes-g63-black": "mercedes-g63-black-champagne",
+  "mercedes-g63-matte-black": "mercedes-g63-matte-black-champagne",
+  "mercedes-g63-gray": "mercedes-g63-gray-champagne",
+  "mercedes-g63-gray-matte": "mercedes-g63-gray-matte-champagne",
+  "mercedes-g63-white": "mercedes-g63-white-champagne",
+  "brabus-g-blue-carbon": "brabus-g-blue-carbon-champagne",
+  "brabus-rocket-900-gray": "brabus-rocket-900-gray-champagne",
+  "porsche-911-gt3-black-matte": "porsche-911-gt3-black-matte-champagne",
+  "ferrari-f8-tributo-red": "ferrari-f8-tributo-red-champagne",
+  "ferrari-roma-red": "ferrari-roma-red-champagne",
+  "gmc-yukon-denali-black": "gmc-yukon-denali-black-champagne",
 };
 
 export function getCarImage(slug: string): string {
@@ -60,7 +61,7 @@ export function getCarImage(slug: string): string {
 }
 
 export function getSiteLogo(): string {
-  return "/logo.svg";
+  return "/logo.png";
 }
 
 /** Resolve legacy blog/car paths to Cloudinary public IDs or local paths. */
@@ -74,7 +75,7 @@ export function resolveImageSrc(src: string): string {
     return heroImage;
   }
 
-  if (src === "/logo.webp" || src === "/logo.svg") {
+  if (src === "/logo.webp" || src === "/logo.svg" || src === "/logo.png") {
     return getSiteLogo();
   }
 

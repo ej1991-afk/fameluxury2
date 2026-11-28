@@ -1,3 +1,5 @@
+import { getAllBrands } from "./cars";
+
 export function brandToSlug(brand: string): string {
   return brand.toLowerCase().replace(/\s+/g, "-");
 }
@@ -63,4 +65,8 @@ export function getBrandDescription(brand: string): string {
     brandDescriptions[brand] ??
     `Explore ${brand} rental Dubai options from our curated luxury fleet.`
   );
+}
+
+export function getBrandBySlug(slug: string): string | undefined {
+  return getAllBrands().find((brand) => brandToSlug(brand) === slug);
 }

@@ -105,7 +105,7 @@ export function Footer() {
               {brands.map((brand) => (
                 <li key={brand} className="break-inside-avoid">
                   <Link
-                    href={`/fleet?brand=${brandToSlug(brand)}`}
+                    href={`/brands/${brandToSlug(brand)}`}
                     className="text-sm text-muted hover:text-foreground"
                   >
                     {brand}

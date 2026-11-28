@@ -40,15 +40,14 @@ export const siteConfig = {
     process.env.NEXT_PUBLIC_GOOGLE_REVIEW_URL?.trim() ||
     "https://search.google.com/local/writereview?placeid=ChIJ6ax_wxZpXz4RHCwKDIswE_4",
   /** Optional real GBP stats — only used for AggregateRating schema when both set. */
-  googleRating: Number(process.env.NEXT_PUBLIC_GOOGLE_RATING || 5) || 0,
-  googleReviewCount:
-    Number(process.env.NEXT_PUBLIC_GOOGLE_REVIEW_COUNT || 42) || 0,
+  googleRating: Number(process.env.NEXT_PUBLIC_GOOGLE_RATING) || 0,
+  googleReviewCount: Number(process.env.NEXT_PUBLIC_GOOGLE_REVIEW_COUNT) || 0,
   hours: "Mon – Sun, 9 AM – 9 PM",
   afterHours: "Urgent issues via WhatsApp after 9 PM",
   whatsappMessage:
     "Hi Fame Luxury! I'd like to enquire about a luxury car rental in Dubai.",
   stats: {
-    vehicles: 17,
+    vehicles: 18,
     brands: 6,
     deliveryAreas: 15,
   },

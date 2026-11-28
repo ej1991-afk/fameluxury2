@@ -389,6 +389,31 @@ export const carContent: Record<string, CarContent> = {
       },
     ],
   },
+  "ferrari-roma-red": {
+    seoTitle: "Ferrari Roma Rental Dubai — Red",
+    seoDescription:
+      "Rent the red Ferrari Roma in Dubai from AED 2,000/day. 620 hp grand-touring coupe, self-drive, hotel, villa, and DXB delivery.",
+    overview: [
+      "The Roma is a red Ferrari grand-touring coupe with a 3.9-litre twin-turbo V8, 620 hp, rear-wheel drive, and an 8-speed dual-clutch gearbox. 0–100 km/h takes 3.4 seconds. Self-drive rental starts from AED 2,000 a day.",
+      "It is the quieter Ferrari on this fleet: hotel valet, Downtown, DIFC, and Jumeirah without the track-car stance of the F8 Tributo. The F8 starts from AED 2,500 a day when you want 720 hp. For five seats, book an Urus from AED 2,200.",
+    ],
+    faqs: [
+      {
+        question: "How much is the Ferrari Roma to rent in Dubai?",
+        answer: "The red Ferrari Roma starts from AED 2,000 per day.",
+      },
+      {
+        question: "Is the Ferrari Roma a no-deposit rental?",
+        answer:
+          "No. The Roma needs a security deposit, confirmed in the WhatsApp quote. The Urus, G63, and Yukon Denali are the no-deposit cars.",
+      },
+      {
+        question: "What age do I need to be to rent the Ferrari Roma?",
+        answer:
+          "Drivers must be 25 or older for the Roma. Bring a passport, licence, and an International Driving Permit if your licence is not in English.",
+      },
+    ],
+  },
   "gmc-yukon-denali-black": {
     seoTitle: "GMC Yukon Denali Rental Dubai — 7 Seats, No Deposit",
     seoDescription:

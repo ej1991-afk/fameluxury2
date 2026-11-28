@@ -17,6 +17,7 @@ export const locations: Location[] = [
     ],
     carSlugs: [
       "ferrari-f8-tributo-red",
+      "ferrari-roma-red",
       "lamborghini-urus-black-2021",
       "mercedes-g63-black",
     ],
@@ -183,15 +184,63 @@ export const locations: Location[] = [
   },
   {
     name: "Dubai Airport (DWC)",
+    slug: "dwc-airport",
     description: "Al Maktoum International Airport delivery.",
+    seoTitle: "Luxury Car Rental DWC Airport Delivery",
+    seoDescription:
+      "Al Maktoum (DWC) airport luxury car handover. Yukon, G63, and Urus with Fame Luxury — share your flight time on WhatsApp.",
+    longDescription:
+      "DWC (Al Maktoum International) is a quieter airport handover than DXB. Fame Luxury can meet approved arrivals with a Yukon, G63, or Urus so you skip the ordinary transfer. Share the flight number and terminal when you book.",
+    highlights: [
+      "DWC terminal handover on request",
+      "Documents checked before landing",
+      "Keep the same car for the rest of the stay",
+    ],
+    carSlugs: [
+      "gmc-yukon-denali-black",
+      "mercedes-g63-white",
+      "lamborghini-urus-black-2021",
+    ],
   },
   {
     name: "Bluewaters Island",
+    slug: "bluewaters",
     description: "Ain Dubai and Caesars Palace area.",
+    seoTitle: "Luxury Car Rental Bluewaters Island",
+    seoDescription:
+      "Luxury car delivery to Bluewaters Island, Caesars Palace, and Ain Dubai. Huracán Spyder, silver Urus, and white G63.",
+    longDescription:
+      "Bluewaters Island sits off JBR with Caesars Palace and the Ain Dubai waterfront. Fame Luxury hands over at the hotel entrance or residence drop-off. The Huracán Spyder is the open-top car for the short hop to JBR and the Marina.",
+    highlights: [
+      "Caesars Palace and island hotel handover",
+      "Short drive to JBR and Dubai Marina",
+      "Spyder, Urus, or G63 matched to the group",
+    ],
+    carSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "lamborghini-urus-silver-2022",
+      "mercedes-g63-white",
+    ],
   },
   {
     name: "City Walk",
+    slug: "city-walk",
     description: "Open-air lifestyle district delivery.",
+    seoTitle: "Luxury Car Rental City Walk Dubai",
+    seoDescription:
+      "Luxury car delivery at City Walk. Ferrari Roma, F8 Tributo, and black G63 with Fame Luxury hotel and residence handover.",
+    longDescription:
+      "City Walk is an open-air district between Downtown and Jumeirah. Fame Luxury delivers to the hotels and residences around the retail streets. The Ferrari Roma and F8 Tributo suit evenings here; the black G63 is the five-seat option.",
+    highlights: [
+      "Hotel and residence handover at City Walk",
+      "Short hop to Downtown or Jumeirah Beach Road",
+      "Ferrari coupe or G63 depending on seats",
+    ],
+    carSlugs: [
+      "ferrari-roma-red",
+      "ferrari-f8-tributo-red",
+      "mercedes-g63-black",
+    ],
   },
   {
     name: "Abu Dhabi",

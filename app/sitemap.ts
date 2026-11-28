@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 import { blogPosts } from "@/lib/blog";
-import { cars } from "@/lib/cars";
+import { brandToSlug } from "@/lib/brands";
+import { cars, getAllBrands } from "@/lib/cars";
 import { getLocationPages } from "@/lib/locations";
 import { absoluteImageUrl } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
@@ -31,6 +32,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.8,
   }));
 
+  const brandRoutes: MetadataRoute.Sitemap = getAllBrands().map((brand) => ({
+    url: `${siteConfig.url}/brands/${brandToSlug(brand)}`,
+    lastModified,
+    changeFrequency: "weekly",
+    priority: 0.75,
+  }));
+
   const locationRoutes: MetadataRoute.Sitemap = getLocationPages().map(
     (location) => ({
       url: `${siteConfig.url}/locations/${location.slug}`,
@@ -48,5 +56,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     images: [absoluteImageUrl(post.image)],
   }));
 
-  return [...staticRoutes, ...fleetRoutes, ...locationRoutes, ...blogRoutes];
+  return [
+    ...staticRoutes,
+    ...fleetRoutes,
+    ...brandRoutes,
+    ...locationRoutes,
+    ...blogRoutes,
+  ];
 }

@@ -1,10 +1,11 @@
 import { categoryLabels } from "@/lib/blog";
+import { brandToSlug, getBrandDescription } from "@/lib/brands";
 import { getCarContent } from "@/lib/car-content";
 import { cars, getAllBrands } from "@/lib/cars";
 import { faqItems } from "@/lib/faq";
 import { resolveImageSrc } from "@/lib/images";
 import { siteConfig } from "@/lib/site";
-import type { BlogPost } from "@/lib/types";
+import type { BlogPost, Car } from "@/lib/types";
 
 export const defaultKeywords = [
   "luxury car rental Dubai",
@@ -32,7 +33,7 @@ export function localBusinessJsonLd() {
     alternateName: siteConfig.alternateNames,
     legalName: siteConfig.legalEntity,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/logo.svg`,
+    logo: `${siteConfig.url}/logo.png`,
     image: `${siteConfig.url}/og-image.jpg`,
     description: siteConfig.description,
     telephone: `+${siteConfig.phoneRaw}`,
@@ -113,6 +114,14 @@ export function websiteJsonLd() {
     url: siteConfig.url,
     description: siteConfig.description,
     inLanguage: "en-AE",
+    potentialAction: {
+      "@type": "SearchAction",
+      target: {
+        "@type": "EntryPoint",
+        urlTemplate: `${siteConfig.url}/fleet?q={search_term_string}`,
+      },
+      "query-input": "required name=search_term_string",
+    },
   };
 }
 
@@ -154,6 +163,7 @@ export function vehicleJsonLd(car: (typeof cars)[number]) {
     description:
       getCarContent(car.slug)?.seoDescription ??
       `Rent the ${car.brand} ${car.name} in Dubai from AED ${car.pricePerDay}/day. Self-drive luxury car rental with hotel, residence, and airport delivery.`,
+    image: absoluteImageUrl(car.image),
     vehicleSeatingCapacity: car.specs.seats,
     vehicleTransmission: car.specs.transmission,
     vehicleEngine: car.specs.engine,
@@ -219,7 +229,7 @@ export function articleJsonLd(post: BlogPost) {
       url: siteConfig.url,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.url}/logo.svg`,
+        url: `${siteConfig.url}/logo.png`,
       },
     },
     image: {
@@ -275,4 +285,28 @@ export function blogPostFaqs(post: BlogPost) {
   return post.content.flatMap((block) =>
     block.type === "faq" ? block.items : [],
   );
+}
+
+export function brandCollectionJsonLd(brand: string, brandCars: Car[]) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    name: `${brand} rental Dubai`,
+    description: getBrandDescription(brand),
+    url: `${siteConfig.url}/brands/${brandToSlug(brand)}`,
+    isPartOf: {
+      "@type": "WebSite",
+      name: siteConfig.name,
+      url: siteConfig.url,
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      itemListElement: brandCars.map((car, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `${siteConfig.url}/fleet/${car.slug}`,
+        name: `${car.brand} ${car.name}`,
+      })),
+    },
+  };
 }

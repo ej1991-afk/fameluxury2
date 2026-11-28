@@ -235,8 +235,8 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Red Ferrari F8 Tributo rental compared with Lamborghini hire in Dubai",
     relatedCarSlugs: [
       "ferrari-f8-tributo-red",
+      "ferrari-roma-red",
       "lamborghini-huracan-evo-coupe-red",
-      "lamborghini-huracan-evo-spyder-blue",
     ],
     featured: false,
     keywords: [
@@ -248,7 +248,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "p",
-        text: "On this fleet the Ferrari is one car: the F8 Tributo, from AED 2,500 a day. The Lamborghinis are the Huracán EVO Coupe from AED 2,200, the Huracán EVO Spyders from AED 2,600, and the Urus from AED 2,200. Pick the badge for seats, roof, and the roads you will actually use — not a magazine ranking.",
+        text: "On this fleet the Ferraris are the Roma from AED 2,000 a day and the F8 Tributo from AED 2,500 a day. The Lamborghinis are the Huracán EVO Coupe from AED 2,200, the Huracán EVO Spyders from AED 2,600, and the Urus from AED 2,200. Pick the badge for seats, roof, and the roads you will actually use — not a magazine ranking.",
       },
       {
         type: "h2",
@@ -792,8 +792,8 @@ export const blogPosts: BlogPost[] = [
     imageAlt: "Red Ferrari F8 Tributo rental in a Dubai studio",
     relatedCarSlugs: [
       "ferrari-f8-tributo-red",
+      "ferrari-roma-red",
       "lamborghini-huracan-evo-coupe-red",
-      "porsche-911-gt3-black-matte",
     ],
     featured: false,
     keywords: [

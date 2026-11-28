@@ -16,7 +16,7 @@ export function BrandMarquee() {
         {loop.map((brand, index) => (
           <Link
             key={`${brand}-${index}`}
-            href={`/fleet?brand=${brandToSlug(brand)}`}
+            href={`/brands/${brandToSlug(brand)}`}
             className="inline-flex h-8 shrink-0 items-center opacity-80 transition-opacity hover:opacity-100"
           >
             <Image

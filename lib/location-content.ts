@@ -138,6 +138,48 @@ export const locationContent: Record<string, LocationContent> = {
       deliveryHow,
     ],
   },
+  "dwc-airport": {
+    details: [
+      "Share the flight number and which DWC terminal you land at. Documents are checked before arrival so the handover is short.",
+      "DWC has more space than DXB for a Yukon or G63 with luggage. You can keep the same car after the airport pickup.",
+    ],
+    faqs: [
+      {
+        question: "Do you deliver to Al Maktoum International (DWC)?",
+        answer:
+          "Yes. Share the flight number and terminal. The concierge times the handover to your landing.",
+      },
+      deliveryHow,
+    ],
+  },
+  bluewaters: {
+    details: [
+      "Bluewaters handover is usually at Caesars Palace or the residence drop-off. Share the hotel or building name; the island has a single access road from JBR.",
+      "From Bluewaters, JBR and Dubai Marina are a few minutes away. The Huracán Spyder is the open-top booking; the silver Urus and white G63 cover five seats.",
+    ],
+    faqs: [
+      {
+        question: "Can you deliver to Caesars Palace Bluewaters?",
+        answer:
+          "Yes. Share the hotel name and arrival time. Handover is at the entrance.",
+      },
+      deliveryHow,
+    ],
+  },
+  "city-walk": {
+    details: [
+      "City Walk hotels and residences have drop-off bays on the inner streets. Share the hotel or building name so the driver is not held at the barrier.",
+      "City Walk sits between Downtown and Jumeirah Beach Road, so it works for an evening in a Ferrari Roma or F8, or a G63 if you need five seats.",
+    ],
+    faqs: [
+      {
+        question: "Can you deliver to a City Walk hotel or residence?",
+        answer:
+          "Yes. Share the property name and a pin if the entrance is on an inner street.",
+      },
+      deliveryHow,
+    ],
+  },
 };
 
 export function getLocationContent(slug: string): LocationContent | undefined {

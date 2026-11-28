@@ -40,7 +40,7 @@ export default function BrandsPage() {
             return (
               <Link
                 key={brand}
-                href={`/fleet?brand=${slug}`}
+                href={`/brands/${slug}`}
                 aria-label={`Rent ${brand} in Dubai`}
                 className="group relative flex flex-col overflow-hidden rounded-lg border border-[#262626] bg-[#0d0d0d] transition-[border-color,box-shadow] duration-300 hover:border-gold/35 hover:shadow-[0_16px_48px_rgba(0,0,0,0.35)] md:min-h-72 md:rounded-xl"
               >

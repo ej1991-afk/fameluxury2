@@ -15,7 +15,7 @@ export const homepageCategories: CategorySection[] = [
     eyebrow: "Sports & supercars",
     title: "Sports car rental in Dubai",
     description:
-      "Drive the Ferrari F8 Tributo, Lamborghini Huracán, Porsche 911 GT3, and Brabus models built for Sheikh Zayed Road, coastal cruising, and events. Self-drive supercar rental with concierge delivery across Dubai.",
+      "Drive the Ferrari Roma, Ferrari F8 Tributo, Lamborghini Huracán, Porsche 911 GT3, and Brabus models built for Sheikh Zayed Road, coastal cruising, and events. Self-drive supercar rental with concierge delivery across Dubai.",
     href: "/fleet?category=supercar",
     cta: "View all supercars",
   },

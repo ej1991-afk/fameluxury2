@@ -14,7 +14,7 @@ import { getAllPosts } from "@/lib/blog";
 import { getCarContent } from "@/lib/car-content";
 import { categoryLabels, cars, getCarBySlug, getCarsByBrand } from "@/lib/cars";
 import { getLocationPages } from "@/lib/locations";
-import { faqJsonLd, vehicleJsonLd } from "@/lib/seo";
+import { absoluteImageUrl, faqJsonLd, vehicleJsonLd } from "@/lib/seo";
 import { siteConfig, whatsappCarUrl } from "@/lib/site";
 import type { Metadata } from "next";
 
@@ -38,6 +38,7 @@ export async function generateMetadata({
   const description =
     content?.seoDescription ??
     `Rent the ${fullName} in Dubai from AED ${car.pricePerDay}/day. Self-drive ${categoryLabels[car.category].toLowerCase()} rental with hotel, residence, and airport delivery.`;
+  const image = absoluteImageUrl(car.image);
   return {
     title,
     description,
@@ -46,6 +47,21 @@ export async function generateMetadata({
       title: `${title} | ${siteConfig.name}`,
       description,
       type: "website",
+      url: `/fleet/${car.slug}`,
+      images: [
+        {
+          url: image,
+          alt: `${fullName} for rent in Dubai`,
+          width: 1280,
+          height: 720,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${title} | ${siteConfig.name}`,
+      description,
+      images: [image],
     },
   };
 }
