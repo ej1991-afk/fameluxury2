@@ -42,6 +42,269 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ferrari-roma-rental-dubai",
+    title: "Ferrari Roma Rental in Dubai",
+    excerpt:
+      "Rent the red Ferrari Roma in Dubai from AED 2,100 a day. 620 hp GT coupe, hotel or DXB handover, and when to book the F8 Tributo instead.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readTime: 6,
+    image: "/blog/ferrari-roma-rental-dubai.webp",
+    imageAlt: "Red Ferrari Roma GT coupe for self-drive rental in Dubai",
+    relatedCarSlugs: [
+      "ferrari-roma-red",
+      "ferrari-f8-tributo-red",
+      "lamborghini-huracan-evo-coupe-red",
+    ],
+    featured: false,
+    keywords: [
+      "Ferrari Roma rental Dubai",
+      "rent Ferrari Roma Dubai",
+      "Ferrari GT rental Dubai",
+      "Ferrari Roma self drive Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "The Ferrari Roma is the quieter Ferrari on the Fame Luxury fleet: a red 2022 GT coupe, 620 hp, rear-wheel drive, and an 8-speed dual-clutch gearbox. Self-drive rental starts from AED 2,100 a day with hotel, villa, or DXB handover. You drive it. You return it. It is not a car for sale.",
+      },
+      {
+        type: "h2",
+        text: "What you are booking",
+      },
+      {
+        type: "ul",
+        items: [
+          "Red Ferrari Roma, 2022 Rosso GT coupe, two seats.",
+          "3.9-litre twin-turbo V8, 620 hp, 0–100 km/h in 3.4 seconds.",
+          "From AED 2,100 a day. A security deposit is required — confirmed in the WhatsApp quote.",
+          "Drivers must be 25 or older. Passport, licence, and an International Driving Permit when the licence is not in English.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "Roma or F8 Tributo",
+      },
+      {
+        type: "p",
+        text: "Book the Roma for Downtown, DIFC, Jumeirah, and hotel valet. The long GT nose and closed coupe roof sit easier in a tower drop-off than a track car. Book the F8 Tributo from AED 2,500 a day when you want 720 hp and the fastest car in this fleet. For a V10 Lamborghini silhouette at a similar GT pace, the Huracán EVO Coupe starts from AED 2,200 a day. Five seats means an Urus from AED 2,200, not a Ferrari.",
+      },
+      {
+        type: "h2",
+        text: "Where it is delivered",
+      },
+      {
+        type: "p",
+        text: "The Roma is listed for Downtown Dubai and DIFC handover. Share the hotel, Gate Avenue building, or DXB terminal and arrival time. At handover we walk through the cameras, drive modes, and fuel. Salik is billed after the hire. Speed cameras are automatic. The first hour should be a calm Jumeirah or Downtown loop, not a launch-control clip.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, pickup pin, and whether you need DXB or DWC delivery.",
+          "Mileage, fuel, excess, and the deposit amount on this car.",
+          "Named drivers. Add a second driver before handover, not after.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is the Ferrari Roma to rent in Dubai?",
+            answer:
+              "The red Ferrari Roma starts from AED 2,100 per day. The rate is a guide. Mileage, insurance, and the deposit are confirmed on WhatsApp before payment.",
+          },
+          {
+            question: "Is the Ferrari Roma a no-deposit rental?",
+            answer:
+              "No. The Roma needs a security deposit. The no-deposit cars are the Urus, G63, and Yukon Denali.",
+          },
+          {
+            question: "Should I book the Roma or the F8 Tributo?",
+            answer:
+              "Book the Roma from AED 2,100 a day for hotel valet, Downtown, and DIFC. Book the F8 Tributo from AED 2,500 a day when you want 720 hp.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "difc-luxury-car-rental",
+    title: "Luxury Car Rental in DIFC",
+    excerpt:
+      "Self-drive Ferrari, G63, and Porsche 911 GT3 delivery in DIFC and Gate Avenue. Building security, meeting-day handover, and which Fame Luxury car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readTime: 6,
+    image: "/blog/difc-luxury-car-rental.webp",
+    imageAlt: "Black Mercedes-Benz G63 AMG for DIFC hotel and office handover",
+    relatedCarSlugs: [
+      "ferrari-f8-tributo-red",
+      "mercedes-g63-black",
+      "porsche-911-gt3-black-matte",
+    ],
+    featured: false,
+    keywords: [
+      "DIFC luxury car rental",
+      "Gate Avenue car delivery Dubai",
+      "rent G63 DIFC",
+      "Ferrari delivery DIFC",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "DIFC is a delivery zone, separate from Downtown. Fame Luxury hands over a self-drive Ferrari F8 Tributo, black G63, or Porsche 911 GT3 at Gate Avenue, a hotel entrance, or a building drop-off. You drive the meeting or the evening. You return the car. Building security is the part first-time bookings underestimate.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for DIFC",
+      },
+      {
+        type: "ul",
+        items: [
+          "G63 AMG Black — five seats, from AED 1,500 a day, no-deposit terms. The usual client-arrival car.",
+          "Ferrari F8 Tributo Red — two seats, from AED 2,500 a day. For an evening after the meeting, not for a board pack in the boot.",
+          "Porsche 911 GT3 Black / Matte — from AED 2,500 a day when you want a sports car that still fits a Gate Avenue bay.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Need a quieter Ferrari for hotel valet on the same trip? The Roma starts from AED 2,100 a day and is listed for Downtown as well as DIFC evenings. Five seats with more height than a G63 is the black Urus from AED 2,200, also no deposit.",
+      },
+      {
+        type: "h2",
+        text: "Handover at Gate Avenue",
+      },
+      {
+        type: "p",
+        text: "Share the building name, meeting time, and any visitor registration the tower uses. DIFC security often asks for the driver’s name in advance — the concierge sends it once the booking is confirmed. Handover is at the entrance or the podium, not in a basement that a G63 cannot enter. Allow extra minutes on weekday mornings.",
+      },
+      {
+        type: "h2",
+        text: "Roads around DIFC",
+      },
+      {
+        type: "p",
+        text: "Sheikh Zayed Road, Downtown, and Business Bay are a short hop. Urban limits around the Gate are commonly 60–80 km/h. Speed cameras are automatic. Salik is billed after the hire. The GT3 and F8 are the wrong cars for a multi-stop office day with luggage — that booking is the G63 or the Yukon Denali from AED 1,000 a day.",
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a car to DIFC?",
+            answer:
+              "Yes. Share the building, meeting time, and any security rules. The driver’s name can be sent ahead when the tower asks for it.",
+          },
+          {
+            question: "Which car is best for a DIFC client meeting?",
+            answer:
+              "Most meeting-day bookings are the black G63 from AED 1,500 a day. Book the F8 Tributo or 911 GT3 from AED 2,500 a day when the hire is for the evening, not the boardroom.",
+          },
+          {
+            question: "Is DIFC the same as Downtown delivery?",
+            answer:
+              "No. DIFC is its own handover area. Downtown covers hotels near the Burj Khalifa and Dubai Mall. Tell us which pin you need.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "winter-luxury-car-rental-dubai",
+    title: "Winter Luxury Car Rental in Dubai",
+    excerpt:
+      "December to March is peak self-drive season in Dubai. Book a Huracán Spyder, G63, or Urus early — hotel handover, DXB arrivals, and what to confirm before you pay.",
+    category: "rental-advice",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-01",
+    updatedAt: "2026-12-01",
+    readTime: 6,
+    image: "/blog/winter-luxury-car-rental-dubai.webp",
+    imageAlt: "Blue Lamborghini Huracán EVO Spyder winter convertible rental in Dubai",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "mercedes-g63-white",
+      "lamborghini-urus-silver-2022",
+    ],
+    featured: false,
+    keywords: [
+      "winter luxury car rental Dubai",
+      "December supercar rental Dubai",
+      "Spyder rental Dubai winter",
+      "peak season car hire Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Winter in Dubai is when open-top weather, hotel occupancy, and DXB arrivals overlap. Fame Luxury still runs a self-drive fleet: you book a Huracán Spyder, G63, or Urus, we hand it over at the hotel or airport, you return it. December to March is the stretch when the convertibles and the white G63 go first.",
+      },
+      {
+        type: "h2",
+        text: "What to book in winter",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Spyder Blue or Black — from AED 2,600 a day. Roof-down weather is October to April. This is the peak-season convertible.",
+          "G63 AMG White — from AED 1,500 a day, no deposit. The winter photoshoot and Palm arrival car.",
+          "Urus Silver — from AED 2,200 a day, no deposit, five seats for families who still want a Lamborghini.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A closed coupe still makes sense on a windy evening or a Downtown valet: the Ferrari Roma from AED 2,100 a day, the Huracán EVO Coupe from AED 2,200, or the F8 Tributo from AED 2,500. Seven seats and luggage after a DXB landing is the Yukon Denali from AED 1,000 a day, also no deposit.",
+      },
+      {
+        type: "h2",
+        text: "How far ahead to enquire",
+      },
+      {
+        type: "p",
+        text: "For Christmas, New Year, and February half-term, send dates on WhatsApp as soon as the hotel is booked. We confirm the car, the daily rate, mileage, and deposit status before payment. Same-day winter hires happen when the diary is open — they are not a plan. Named drivers, 25+ on the supercars, and an International Driving Permit when the licence is not in English still apply.",
+      },
+      {
+        type: "h2",
+        text: "Handover in peak weeks",
+      },
+      {
+        type: "ul",
+        items: [
+          "Share the hotel pin, villa gate, or DXB/DWC flight number.",
+          "Palm, Marina, and JBR drop-offs take longer on weekend evenings. Allow extra time at handover.",
+          "Salik is billed after the hire. Speed cameras do not pause for tourists.",
+          "The Spyder, Ferrari, GT3, and Brabus cars need a deposit. The Urus, G63, and Yukon are the no-deposit winter SUVs.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Is winter a good time to rent a convertible in Dubai?",
+            answer:
+              "Yes. October to April is the open-top window. The Huracán EVO Spyder starts from AED 2,600 a day. Book early for December and January.",
+          },
+          {
+            question: "Which Fame Luxury cars book out first in winter?",
+            answer:
+              "The Spyder, the white G63, and the silver Urus. If those dates are taken, the Roma, Huracán Coupe, and Yukon Denali are the usual alternatives.",
+          },
+          {
+            question: "Can you still deliver to DXB in December?",
+            answer:
+              "Yes. Share the flight number and terminal. Peak arrivals mean the handover is timed to the landing, not to a guess.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "palm-jumeirah-luxury-car-rental",
     title: "Luxury Car Rental on Palm Jumeirah",
     excerpt:
@@ -248,7 +511,7 @@ export const blogPosts: BlogPost[] = [
     content: [
       {
         type: "p",
-        text: "On this fleet the Ferraris are the Roma from AED 2,000 a day and the F8 Tributo from AED 2,500 a day. The Lamborghinis are the Huracán EVO Coupe from AED 2,200, the Huracán EVO Spyders from AED 2,600, and the Urus from AED 2,200. Pick the badge for seats, roof, and the roads you will actually use — not a magazine ranking.",
+        text: "On this fleet the Ferraris are the Roma from AED 2,100 a day and the F8 Tributo from AED 2,500 a day. The Lamborghinis are the Huracán EVO Coupe from AED 2,200, the Huracán EVO Spyders from AED 2,600, and the Urus from AED 2,200. Pick the badge for seats, roof, and the roads you will actually use — not a magazine ranking.",
       },
       {
         type: "h2",

@@ -314,7 +314,7 @@ export const cars: Car[] = [
     brand: "Ferrari",
     category: "supercar",
     tagline: "2022 Rosso GT coupe",
-    pricePerDay: 2000,
+    pricePerDay: 2100,
     image: "/cars/ferrari-roma-red-champagne.webp",
     specs: {
       horsepower: 620,

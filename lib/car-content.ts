@@ -392,15 +392,15 @@ export const carContent: Record<string, CarContent> = {
   "ferrari-roma-red": {
     seoTitle: "Ferrari Roma Rental Dubai — Red",
     seoDescription:
-      "Rent the red Ferrari Roma in Dubai from AED 2,000/day. 620 hp grand-touring coupe, self-drive, hotel, villa, and DXB delivery.",
+      "Rent the red Ferrari Roma in Dubai from AED 2,100/day. 620 hp grand-touring coupe, self-drive, hotel, villa, and DXB delivery.",
     overview: [
-      "The Roma is a red Ferrari grand-touring coupe with a 3.9-litre twin-turbo V8, 620 hp, rear-wheel drive, and an 8-speed dual-clutch gearbox. 0–100 km/h takes 3.4 seconds. Self-drive rental starts from AED 2,000 a day.",
+      "The Roma is a red Ferrari grand-touring coupe with a 3.9-litre twin-turbo V8, 620 hp, rear-wheel drive, and an 8-speed dual-clutch gearbox. 0–100 km/h takes 3.4 seconds. Self-drive rental starts from AED 2,100 a day.",
       "It is the quieter Ferrari on this fleet: hotel valet, Downtown, DIFC, and Jumeirah without the track-car stance of the F8 Tributo. The F8 starts from AED 2,500 a day when you want 720 hp. For five seats, book an Urus from AED 2,200.",
     ],
     faqs: [
       {
         question: "How much is the Ferrari Roma to rent in Dubai?",
-        answer: "The red Ferrari Roma starts from AED 2,000 per day.",
+        answer: "The red Ferrari Roma starts from AED 2,100 per day.",
       },
       {
         question: "Is the Ferrari Roma a no-deposit rental?",
