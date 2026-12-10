@@ -28,7 +28,7 @@ export function cloudinaryUrl(
 
 export const heroImage = isCloudinaryEnabled()
   ? cloudinaryPublicId("hero")
-  : "/hero.webp";
+  : "/hero-supercar.webp";
 
 /** Champagne studio shots with plates removed. */
 const carImageFileSlugs: Record<string, string> = {
@@ -61,7 +61,7 @@ export function getCarImage(slug: string): string {
 }
 
 export function getSiteLogo(): string {
-  return "/logo.png";
+  return "/logo.webp";
 }
 
 /** Resolve legacy blog/car paths to Cloudinary public IDs or local paths. */
@@ -71,7 +71,7 @@ export function resolveImageSrc(src: string): string {
     return getCarImage(carMatch[1]);
   }
 
-  if (src === "/hero.webp") {
+  if (src === "/hero.webp" || src === "/hero-supercar.webp") {
     return heroImage;
   }
 

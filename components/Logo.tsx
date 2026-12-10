@@ -14,11 +14,11 @@ export function Logo({ className = "" }: LogoProps) {
     >
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img
-        src={`/logo.png?v=favicon`}
+        src={`/logo.webp?v=shield`}
         alt={`${siteConfig.name} Cars Rental Dubai`}
-        width={64}
-        height={64}
-        className="h-[3.6rem] w-[3.6rem] rounded-md object-cover sm:h-16 sm:w-16"
+        width={62}
+        height={68}
+        className="h-[3.6rem] w-auto object-contain sm:h-16"
         decoding="async"
       />
     </Link>

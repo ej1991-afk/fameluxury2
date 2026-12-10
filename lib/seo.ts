@@ -33,7 +33,7 @@ export function localBusinessJsonLd() {
     alternateName: siteConfig.alternateNames,
     legalName: siteConfig.legalEntity,
     url: siteConfig.url,
-    logo: `${siteConfig.url}/logo.png`,
+    logo: `${siteConfig.url}/logo.webp`,
     image: `${siteConfig.url}/og-image.jpg`,
     description: siteConfig.description,
     telephone: `+${siteConfig.phoneRaw}`,
@@ -229,7 +229,7 @@ export function articleJsonLd(post: BlogPost) {
       url: siteConfig.url,
       logo: {
         "@type": "ImageObject",
-        url: `${siteConfig.url}/logo.png`,
+        url: `${siteConfig.url}/logo.webp`,
       },
     },
     image: {

@@ -120,9 +120,9 @@ export default function HomePage() {
         <div className="pointer-events-none absolute inset-0">
           <Image
             src={heroImage}
-            alt="Luxury supercar rental in Dubai with Fame Luxury concierge delivery"
+            alt="Ferrari supercar rental in Dubai with Fame Luxury concierge delivery"
             fill
-            className="object-cover object-center"
+            className="object-cover object-[82%_center] lg:object-[88%_center]"
             priority
             sizes="100vw"
           />
