@@ -42,6 +42,274 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "downtown-dubai-luxury-car-rental",
+    title: "Luxury Car Rental in Downtown Dubai",
+    excerpt:
+      "Self-drive Ferrari Roma, F8 Tributo, Urus, or G63 delivered to hotels near the Burj Khalifa and Dubai Mall. Handover, valet, and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    readTime: 6,
+    image: "/blog/downtown-dubai-luxury-car-rental.webp",
+    imageAlt:
+      "Red Ferrari Roma for self-drive luxury car rental in Downtown Dubai",
+    relatedCarSlugs: [
+      "ferrari-roma-red",
+      "ferrari-f8-tributo-red",
+      "mercedes-g63-black",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Downtown Dubai",
+      "Burj Khalifa car rental",
+      "Ferrari rental Downtown Dubai",
+      "G63 delivery Dubai Mall",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Downtown Dubai is a hotel-handover zone, not a showroom. Fame Luxury delivers a self-drive Ferrari Roma, F8 Tributo, black Urus, or G63 to the Address, Armani, Palace, or a residence near Dubai Mall. You drive it. You return it. DIFC and Gate Avenue are a separate pin — that booking is the DIFC page.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Downtown",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ferrari Roma Red — from AED 2,100 a day. The quieter Ferrari for hotel valet and evening skyline loops.",
+          "Ferrari F8 Tributo Red — from AED 2,500 a day when you want 720 hp and two seats.",
+          "G63 AMG Black — from AED 1,500 a day, five seats, no-deposit terms. The usual client-arrival SUV.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Five seats with a Lamborghini badge is the black Urus from AED 2,200 a day, also no deposit. A Spyder is the wrong car for a Downtown valet queue — book that for Marina, JBR, or the Palm.",
+      },
+      {
+        type: "h2",
+        text: "Hotel handover near the Burj",
+      },
+      {
+        type: "p",
+        text: "Share the hotel name, entrance, and time. Concierge often wants the driver’s name before a G63 or Ferrari can wait at the porte-cochère. Handover is at the arrival bay, not in a height-limited basement. We walk through cameras, drive modes, and fuel on the spot. Salik is billed after the hire. Urban limits around the Mall are commonly 60–80 km/h; Sheikh Zayed Road is faster and fully camera-covered.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm on WhatsApp",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel pin, and whether you also need DXB on the same booking.",
+          "Mileage, deposit status, and named drivers. Supercars are 25+.",
+          "Downtown vs DIFC. They are not the same drop-off.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a luxury car to Downtown Dubai?",
+            answer:
+              "Yes. Share the hotel or residence near the Burj Khalifa or Dubai Mall. The driver’s name can be sent to concierge before handover.",
+          },
+          {
+            question: "Which car is best for a Downtown hotel valet?",
+            answer:
+              "Book the Ferrari Roma from AED 2,100 a day or the G63 from AED 1,500 a day. Book the F8 Tributo from AED 2,500 a day when the evening is the point of the hire.",
+          },
+          {
+            question: "Is Downtown the same as DIFC delivery?",
+            answer:
+              "No. Downtown covers Burj Khalifa and Dubai Mall hotels. DIFC is Gate Avenue and the financial district. Tell us which pin you need.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dubai-marina-jbr-luxury-car-rental",
+    title: "Luxury Car Rental in Dubai Marina and JBR",
+    excerpt:
+      "Huracán Spyder, 911 GT3, or Urus delivered to Marina Walk and JBR hotels. Coastal routes, weekend handover, and which Fame Luxury car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    readTime: 6,
+    image: "/blog/dubai-marina-jbr-luxury-car-rental.webp",
+    imageAlt:
+      "Blue Lamborghini Huracán EVO Spyder for Dubai Marina and JBR rental",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "porsche-911-gt3-black-matte",
+      "lamborghini-urus-gray-2021",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Dubai Marina",
+      "JBR supercar rental",
+      "Huracán Spyder Marina Dubai",
+      "convertible rental JBR",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Dubai Marina and JBR are the coastal handover belt: Marina Walk hotels, The Walk, and waterfront residences. Fame Luxury delivers a self-drive Huracán EVO Spyder, Porsche 911 GT3, or Urus. You drive Jumeirah Beach Road or the Marina loop. You return the car. Bluewaters is next door but is its own pin.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Marina and JBR",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Spyder Blue or Black — from AED 2,600 a day. The open-top car for October to April on the beach road.",
+          "Porsche 911 GT3 Black / Matte — from AED 2,500 a day when you want a sports car that still fits a hotel bay.",
+          "Urus Gray — from AED 2,200 a day, five seats, no deposit. The family or luggage option after a JBR landing.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A closed coupe for a windy evening is the Huracán EVO Coupe from AED 2,200 or the Ferrari Roma from AED 2,100. Seven seats is the Yukon Denali from AED 1,000 a day, also no deposit. Weekend evenings at JBR take longer at handover — allow extra minutes.",
+      },
+      {
+        type: "h2",
+        text: "Handover at Marina Walk and The Walk",
+      },
+      {
+        type: "p",
+        text: "Share the hotel, tower, or villa gate. Height-limited podiums are common — a G63 or Urus waits at the entrance, not in a basement. At handover we cover the roof on the Spyder, cameras, and fuel. Salik is billed after the hire. Beach-road limits are typically 60–80 km/h. Speed cameras do not pause for convertibles.",
+      },
+      {
+        type: "h2",
+        text: "What to send before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel pin, and whether you need DXB or DWC the same day.",
+          "Named drivers. Spyder, GT3, and Ferrari cars need a deposit and 25+.",
+          "Marina vs JBR vs Bluewaters. They are three drop-offs, not one.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can you deliver a Lamborghini to Dubai Marina or JBR?",
+            answer:
+              "Yes. The Huracán EVO Spyder starts from AED 2,600 a day and the Urus from AED 2,200 a day. Share the hotel or residence pin on WhatsApp.",
+          },
+          {
+            question: "Is a convertible the right Marina rental in summer?",
+            answer:
+              "October to April is the open-top window. In summer, book the Spyder for evenings only or take the Huracán Coupe from AED 2,200 a day.",
+          },
+          {
+            question: "Is JBR the same as Marina delivery?",
+            answer:
+              "They sit next to each other but the pin is different. Tell us the hotel name. Bluewaters is a separate handover.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "g63-vs-urus-rental-dubai",
+    title: "G63 vs Urus Rental in Dubai",
+    excerpt:
+      "Mercedes-Benz G63 from AED 1,500 a day or Lamborghini Urus from AED 2,200. Both no deposit, five seats — which Fame Luxury SUV to book.",
+    category: "guides",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-10",
+    updatedAt: "2026-12-10",
+    readTime: 6,
+    image: "/blog/g63-vs-urus-rental-dubai.webp",
+    imageAlt:
+      "Silver Lamborghini Urus compared with G63 rental options in Dubai",
+    relatedCarSlugs: [
+      "mercedes-g63-black",
+      "lamborghini-urus-silver-2022",
+      "gmc-yukon-denali-black",
+    ],
+    featured: false,
+    keywords: [
+      "G63 vs Urus rental Dubai",
+      "Urus or G-Wagon Dubai",
+      "luxury SUV rental Dubai comparison",
+      "no deposit G63 Urus Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "The two five-seat no-deposit SUVs on this fleet are the Mercedes-Benz G63 AMG from AED 1,500 a day and the Lamborghini Urus from AED 2,200 a day. Both are self-drive. Both hand over at a hotel, villa, or DXB. The choice is badge, height, and how the car sits in a valet line — not a magazine ranking.",
+      },
+      {
+        type: "h2",
+        text: "What you are comparing",
+      },
+      {
+        type: "ul",
+        items: [
+          "G63 AMG — six colours including black, white, gray, and matte. Five seats. From AED 1,500 a day. No deposit.",
+          "Urus — gray, silver, and black. Five seats. From AED 2,200 a day. No deposit.",
+          "Yukon Denali — seven seats from AED 1,000 a day, no deposit, when the group is larger than five.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "When to book the G63",
+      },
+      {
+        type: "p",
+        text: "Book the G63 for Downtown, DIFC, Palm arrivals, and family days when you want the boxy silhouette without supercar money. White is the photoshoot and wedding car. Black is the meeting-day car. It is the wrong car for seven passengers — that is the Yukon. If you want the same shape with more power, the Brabus G-Class Blue / Black Carbon starts from AED 1,800 a day and needs a deposit.",
+      },
+      {
+        type: "h2",
+        text: "When to book the Urus",
+      },
+      {
+        type: "p",
+        text: "Book the Urus when the Lamborghini badge matters more than the G-Wagen outline: Marina, JBR, hotel valet, and evening Sheikh Zayed Road. It sits lower than a G63 and still takes five. A two-seat Lamborghini is the Huracán EVO Coupe from AED 2,200 or the Spyder from AED 2,600 — not an SUV.",
+      },
+      {
+        type: "h2",
+        text: "What does not change",
+      },
+      {
+        type: "ul",
+        items: [
+          "Passport, licence, and an International Driving Permit when the licence is not in English.",
+          "Salik billed after the hire. Speed cameras are automatic.",
+          "Rates are a guide. Mileage, insurance, and dates are confirmed on WhatsApp before payment.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Is the G63 cheaper to rent than the Urus in Dubai?",
+            answer:
+              "Yes on this fleet. The G63 starts from AED 1,500 a day. The Urus starts from AED 2,200 a day. Both can be no-deposit. The quote still depends on dates and mileage.",
+          },
+          {
+            question: "Which is better for a family in Dubai?",
+            answer:
+              "Both seat five. Book the G63 for height and luggage. Book the Urus for the Lamborghini badge. Seven seats is the Yukon Denali from AED 1,000 a day.",
+          },
+          {
+            question: "Do the G63 and Urus need a security deposit?",
+            answer:
+              "No on the standard Fame Luxury terms for these SUVs. The Spyder, Ferrari, GT3, and Brabus cars still need a deposit.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "ferrari-roma-rental-dubai",
     title: "Ferrari Roma Rental in Dubai",
     excerpt:
