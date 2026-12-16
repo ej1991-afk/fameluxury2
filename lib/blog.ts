@@ -42,6 +42,272 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "ferrari-rental-dubai",
+    title: "Ferrari Rental in Dubai",
+    excerpt:
+      "Rent a Ferrari in Dubai from AED 2,100 a day. Self-drive Roma or F8 Tributo with hotel and DXB handover — deposit, age 25+, and which model to book.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readTime: 6,
+    image: "/blog/ferrari-rental-dubai.webp",
+    imageAlt: "Red Ferrari F8 Tributo for self-drive Ferrari rental in Dubai",
+    relatedCarSlugs: [
+      "ferrari-roma-red",
+      "ferrari-f8-tributo-red",
+      "lamborghini-huracan-evo-coupe-red",
+    ],
+    featured: false,
+    keywords: [
+      "Ferrari rental Dubai",
+      "rent Ferrari Dubai",
+      "self drive Ferrari Dubai",
+      "Ferrari hire cost Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Fame Luxury rents two Ferraris in Dubai, both self-drive: the red Roma from AED 2,100 a day and the red F8 Tributo from AED 2,500 a day. Hotel, villa, or DXB handover. You drive it. You return it. Neither car is for sale. A security deposit is required on both. Drivers must be 25 or older.",
+      },
+      {
+        type: "h2",
+        text: "Roma or F8 Tributo",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ferrari Roma Red — 2022 GT coupe, 620 hp, two seats, from AED 2,100 a day. Hotel valet, Downtown, DIFC, Jumeirah.",
+          "Ferrari F8 Tributo Red — 720 hp, two seats, from AED 2,500 a day. The fastest car on this fleet.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A V10 Lamborghini silhouette at a similar GT pace is the Huracán EVO Coupe from AED 2,200 a day. Five seats means an Urus from AED 2,200 or a G63 from AED 1,500 — not a Ferrari.",
+      },
+      {
+        type: "h2",
+        text: "What a Ferrari hire includes",
+      },
+      {
+        type: "p",
+        text: "Share dates and a hotel or DXB pin on WhatsApp. We confirm mileage, insurance, and the deposit before payment. At handover we walk through cameras, drive modes, and fuel. Salik is billed after the hire. Speed cameras are automatic. The first hour should be a calm Downtown or Jumeirah loop, not a launch-control clip.",
+      },
+      {
+        type: "h2",
+        text: "Documents",
+      },
+      {
+        type: "ul",
+        items: [
+          "Passport and a licence held for at least one year.",
+          "International Driving Permit when the licence is not in English.",
+          "Named drivers added before handover. UAE residents use Emirates ID and a UAE licence.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Ferrari to rent in Dubai?",
+            answer:
+              "On this fleet the Roma starts from AED 2,100 a day and the F8 Tributo from AED 2,500 a day. Mileage and the deposit are confirmed on WhatsApp.",
+          },
+          {
+            question: "Can tourists rent a Ferrari in Dubai?",
+            answer:
+              "Yes, self-drive, from age 25. Bring a passport, licence, and an IDP when the licence is not in English. Hotel or DXB handover is available.",
+          },
+          {
+            question: "Is Ferrari rental in Dubai no-deposit?",
+            answer:
+              "No. Both Ferraris need a security deposit. The no-deposit cars are the Urus, G63, and Yukon Denali.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dxb-airport-luxury-car-rental",
+    title: "Luxury Car Rental at DXB Airport",
+    excerpt:
+      "Skip the ordinary transfer. Fame Luxury can hand over a G63, Urus, or Yukon at DXB so you self-drive to the hotel. Flight timing, documents, and rates.",
+    category: "rental-advice",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readTime: 6,
+    image: "/blog/dxb-airport-luxury-car-rental.webp",
+    imageAlt:
+      "White Mercedes-Benz G63 AMG for DXB airport luxury car rental handover",
+    relatedCarSlugs: [
+      "mercedes-g63-white",
+      "lamborghini-urus-black-2021",
+      "gmc-yukon-denali-black",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental DXB",
+      "Dubai airport supercar pickup",
+      "G63 rental DXB airport",
+      "self drive car hire Dubai Airport",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "DXB handover means the car meets you at the terminal after landing, or you drop it before a departure. Fame Luxury still runs self-drive: Yukon from AED 1,000 a day, G63 from AED 1,500, Urus from AED 2,200. You drive to the hotel. You return the car. DWC is a different airport — say which one.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book off the plane",
+      },
+      {
+        type: "ul",
+        items: [
+          "Yukon Denali — seven seats, from AED 1,000 a day, no deposit. Luggage after a family landing.",
+          "G63 AMG White — five seats, from AED 1,500 a day, no deposit. The usual DXB-to-Palm arrival.",
+          "Urus Black — five seats, from AED 2,200 a day, no deposit, when the badge matters on Sheikh Zayed Road.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A two-seat Ferrari or Spyder after a long-haul is the wrong first hour. Book those for the next morning from the hotel. DXB peak weeks (December to March) need the flight number, not a guess.",
+      },
+      {
+        type: "h2",
+        text: "How DXB handover works",
+      },
+      {
+        type: "p",
+        text: "Send the flight number, terminal, and WhatsApp while you are still in the air if the landing shifted. Documents are checked before you collect the keys: passport, licence, IDP when the licence is not in English. We walk through cameras, fuel, and the route to the hotel. Salik is billed after the hire. Speed cameras start on the airport roads.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "DXB or DWC. Dates, named drivers, and whether the same car stays for the whole trip.",
+          "Mileage, deposit status, and a hotel pin for the return.",
+          "Supercars are 25+. The Yukon, G63, and Urus are the usual airport cars.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a luxury car to DXB?",
+            answer:
+              "Yes, on request. Share the flight number and terminal. The G63, Urus, and Yukon are the usual airport cars.",
+          },
+          {
+            question: "Is DXB the same as hotel delivery?",
+            answer:
+              "No. DXB is timed to the landing. Hotel handover is a separate pin. Many bookings do both: airport in, hotel out.",
+          },
+          {
+            question: "Can I rent a Ferrari at Dubai Airport?",
+            answer:
+              "The F8 and Roma can be arranged, with a deposit and age 25+. For the drive from the terminal, most clients take a G63 or Yukon and book the Ferrari the next day.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "self-drive-luxury-car-rental-dubai",
+    title: "Self-Drive Luxury Car Rental in Dubai",
+    excerpt:
+      "Fame Luxury is self-drive only. Rent a Ferrari, Lamborghini, G63, or Yukon from AED 1,000 a day with hotel or DXB handover — you drive, you return.",
+    category: "rental-advice",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-16",
+    updatedAt: "2026-12-16",
+    readTime: 6,
+    image: "/blog/self-drive-luxury-car-rental-dubai.webp",
+    imageAlt:
+      "Matte black Porsche 911 GT3 for self-drive luxury car rental in Dubai",
+    relatedCarSlugs: [
+      "porsche-911-gt3-black-matte",
+      "ferrari-roma-red",
+      "mercedes-g63-black",
+    ],
+    featured: false,
+    keywords: [
+      "self drive luxury car rental Dubai",
+      "self drive supercar Dubai",
+      "rent luxury car Dubai self drive",
+      "no chauffeur luxury car hire Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Fame Luxury is self-drive only. There is no chauffeur on this fleet. You book a Ferrari, Lamborghini, Porsche, G63, or Yukon, we hand it over at a hotel, villa, or DXB, you drive, you return it. Guide rates start from AED 1,000 a day for the Yukon Denali.",
+      },
+      {
+        type: "h2",
+        text: "What self-drive means here",
+      },
+      {
+        type: "ul",
+        items: [
+          "You are the named driver. Add a second driver before handover, not after.",
+          "Documents are checked before the keys: passport, licence, IDP when the licence is not in English.",
+          "Mileage, insurance, and deposit status are confirmed on WhatsApp before payment.",
+        ],
+      },
+      {
+        type: "h2",
+        text: "What to book",
+      },
+      {
+        type: "p",
+        text: "Two seats and a supercar: Ferrari Roma from AED 2,100, F8 Tributo from AED 2,500, Huracán EVO Coupe from AED 2,200, Spyder from AED 2,600, 911 GT3 from AED 2,500. Five seats, no deposit: G63 from AED 1,500, Urus from AED 2,200. Seven seats: Yukon Denali from AED 1,000, also no deposit. Brabus G-Class from AED 1,800 and Rocket 900 from AED 2,000 need a deposit.",
+      },
+      {
+        type: "h2",
+        text: "Age and roads",
+      },
+      {
+        type: "p",
+        text: "Minimum age is 21 on selected SUVs. Ferrari, Lamborghini, and Porsche hires are 25+. Urban limits are commonly 60–80 km/h. Sheikh Zayed Road is faster and fully camera-covered. Salik is billed after the hire. Self-drive is not a reason to treat Dubai as a track.",
+      },
+      {
+        type: "h2",
+        text: "How to enquire",
+      },
+      {
+        type: "ul",
+        items: [
+          "Send dates, a hotel or DXB pin, and the car on WhatsApp.",
+          "We confirm availability, the daily rate, mileage, and deposit.",
+          "Handover is at the entrance or podium — not a height-limited basement for a G63.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Does Fame Luxury offer chauffeur-driven luxury cars?",
+            answer:
+              "No. The fleet is self-drive only. You rent and drive the car yourself after document checks.",
+          },
+          {
+            question: "What is the cheapest self-drive luxury car at Fame Luxury?",
+            answer:
+              "The GMC Yukon Denali starts from AED 1,000 a day, no deposit. The G63 starts from AED 1,500 a day, also no deposit.",
+          },
+          {
+            question: "Can tourists self-drive a supercar in Dubai?",
+            answer:
+              "Yes, from age 25 on Ferrari, Lamborghini, and Porsche. Bring a passport, licence, and an International Driving Permit when the licence is not in English.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "downtown-dubai-luxury-car-rental",
     title: "Luxury Car Rental in Downtown Dubai",
     excerpt:
