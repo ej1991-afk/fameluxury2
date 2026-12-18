@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { Cormorant_Garamond, Plus_Jakarta_Sans } from "next/font/google";
+import { cormorant } from "@/app/fonts-display";
+import { plusJakarta } from "@/app/fonts-sans";
 import { Analytics } from "@/components/Analytics";
 import { CompareProvider } from "@/components/CompareProvider";
 import { CurrencyProvider } from "@/components/CurrencyProvider";
@@ -10,18 +11,6 @@ import { MobileNav } from "@/components/MobileNav";
 import { localBusinessJsonLd, websiteJsonLd, defaultKeywords } from "@/lib/seo";
 import { siteConfig } from "@/lib/site";
 import "./globals.css";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  variable: "--font-plus-jakarta",
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-});
-
-const cormorant = Cormorant_Garamond({
-  variable: "--font-cormorant",
-  subsets: ["latin"],
-  weight: ["500", "600", "700"],
-});
 
 const metaDomainVerification =
   process.env.NEXT_PUBLIC_META_DOMAIN_VERIFICATION?.trim();
