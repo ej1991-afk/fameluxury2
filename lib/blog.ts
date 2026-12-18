@@ -42,6 +42,270 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "lamborghini-rental-dubai",
+    title: "Lamborghini Rental in Dubai",
+    excerpt:
+      "Rent a Lamborghini in Dubai from AED 2,200 a day. Self-drive Huracán Coupe, Spyder from AED 2,600, or Urus with hotel and DXB handover.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readTime: 6,
+    image: "/blog/lamborghini-rental-dubai.webp",
+    imageAlt:
+      "Red Lamborghini Huracán EVO Coupe for self-drive rental in Dubai",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-coupe-red",
+      "lamborghini-huracan-evo-spyder-blue",
+      "lamborghini-urus-silver-2022",
+    ],
+    featured: false,
+    keywords: [
+      "Lamborghini rental Dubai",
+      "rent Lamborghini Dubai",
+      "Huracán rental Dubai",
+      "Urus hire Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Fame Luxury rents Lamborghinis in Dubai as self-drive only: the red Huracán EVO Coupe from AED 2,200 a day, the Huracán EVO Spyder from AED 2,600, and the Urus from AED 2,200. Hotel, villa, or DXB handover. You drive it. You return it. Nothing on this fleet is for sale.",
+      },
+      {
+        type: "h2",
+        text: "Which Lamborghini to book",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Coupe Red — two seats, 640 hp, from AED 2,200 a day. Deposit required, age 25+.",
+          "Huracán EVO Spyder Blue or Black — two seats, from AED 2,600 a day. Open-top weather is October to April.",
+          "Urus Gray, Silver, or Black — five seats, from AED 2,200 a day, no deposit.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A quieter two-seat GT is the Ferrari Roma from AED 2,100 a day. Five seats without a Lamborghini badge is the G63 from AED 1,500, also no deposit. Seven seats is the Yukon Denali from AED 1,000.",
+      },
+      {
+        type: "h2",
+        text: "Where it is delivered",
+      },
+      {
+        type: "p",
+        text: "The Spyder suits Marina, JBR, Jumeirah Beach Road, and the Palm. The Coupe sits easier in Downtown valet. The Urus is the hotel-and-family car. Share the pin on WhatsApp. At handover we walk through cameras, drive modes, the roof on the Spyder, and fuel. Salik is billed after the hire. Speed cameras are automatic.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel or DXB pin, and named drivers.",
+          "Mileage and deposit. The Huracáns need a deposit. The Urus does not.",
+          "Passport, licence, and an International Driving Permit when the licence is not in English.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Lamborghini to rent in Dubai?",
+            answer:
+              "The Huracán EVO Coupe starts from AED 2,200 a day, the Spyder from AED 2,600, and the Urus from AED 2,200. Rates are a guide. Mileage and deposit status are confirmed on WhatsApp.",
+          },
+          {
+            question: "Can tourists rent a Lamborghini in Dubai?",
+            answer:
+              "Yes, self-drive. Huracáns are 25+. Bring a passport, licence, and an IDP when the licence is not in English. Hotel or DXB handover is available.",
+          },
+          {
+            question: "Is Lamborghini rental in Dubai no-deposit?",
+            answer:
+              "The Urus can be no-deposit. The Huracán Coupe and Spyder need a security deposit.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "jumeirah-luxury-car-rental",
+    title: "Luxury Car Rental in Jumeirah",
+    excerpt:
+      "Self-drive Huracán Spyder, white G63, or Ferrari F8 delivered to Jumeirah Beach Road villas and boutique hotels. Handover, the Burj Al Arab stretch, and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readTime: 6,
+    image: "/blog/jumeirah-luxury-car-rental.webp",
+    imageAlt:
+      "Black Lamborghini Huracán EVO Spyder for Jumeirah Beach Road rental",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "mercedes-g63-white",
+      "ferrari-f8-tributo-red",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Jumeirah",
+      "Jumeirah Beach Road supercar rental",
+      "Spyder rental Jumeirah Dubai",
+      "G63 villa delivery Jumeirah",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Jumeirah is Beach Road villas and boutique hotels between JBR and Umm Suqeim, not Downtown and not the Palm. Fame Luxury delivers a self-drive Huracán EVO Spyder, white G63, or Ferrari F8 Tributo to the gate or the hotel entrance. You drive the coastal stretch past the Burj Al Arab. You return the car.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Jumeirah",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Spyder — from AED 2,600 a day. The open-top car for Beach Road from October to April.",
+          "G63 AMG White — from AED 1,500 a day, five seats, no deposit. Villa gates and family days.",
+          "Ferrari F8 Tributo Red — from AED 2,500 a day when you want 720 hp and two seats.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A quieter Ferrari for hotel valet is the Roma from AED 2,100 a day. Five seats with a Lamborghini badge is the Urus from AED 2,200. Marina and JBR sit next door but they are different pins.",
+      },
+      {
+        type: "h2",
+        text: "Villa and boutique-hotel handover",
+      },
+      {
+        type: "p",
+        text: "Share the villa gate, hotel name, or Beach Road pin. Height-limited ramps are common — a G63 waits at the entrance. At handover we cover the Spyder roof, cameras, and fuel. Beach Road is typically 60–80 km/h and camera-covered. Salik is billed after the hire.",
+      },
+      {
+        type: "h2",
+        text: "What to send on WhatsApp",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, the exact gate or hotel, and named drivers.",
+          "Whether you also need DXB the same day.",
+          "Jumeirah vs Palm vs Marina. They are three drop-offs.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a car to Jumeirah Beach Road?",
+            answer:
+              "Yes. Share the villa or hotel pin. The Spyder, white G63, and F8 Tributo are the cars listed for this stretch.",
+          },
+          {
+            question: "Is Jumeirah the same as Palm Jumeirah delivery?",
+            answer:
+              "No. Jumeirah is the mainland Beach Road. Palm Jumeirah is the crescent and trunk. Tell us which pin you need.",
+          },
+          {
+            question: "Which car is best for a Jumeirah villa?",
+            answer:
+              "Most villa bookings are the white G63 from AED 1,500 a day. Book the Spyder from AED 2,600 a day for open-top Beach Road weather.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "business-bay-luxury-car-rental",
+    title: "Luxury Car Rental in Business Bay",
+    excerpt:
+      "Urus, G63, or Brabus Rocket 900 delivered to Business Bay towers and canal residences. Building security, meeting-day handover, and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-18",
+    updatedAt: "2026-12-18",
+    readTime: 6,
+    image: "/blog/business-bay-luxury-car-rental.webp",
+    imageAlt:
+      "Gray Brabus Rocket 900 for Business Bay luxury car rental handover",
+    relatedCarSlugs: [
+      "lamborghini-urus-black-2021",
+      "mercedes-g63-gray",
+      "brabus-rocket-900-gray",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Business Bay",
+      "Urus delivery Business Bay",
+      "G63 rental Business Bay Dubai",
+      "Brabus rental canal Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Business Bay sits between Downtown and DIFC: canal residences and office towers. Fame Luxury hands over a self-drive black Urus, gray G63, or Brabus Rocket 900 at the building entrance or podium. You drive the meeting or the evening. You return the car. Tower security is the part first-time bookings underestimate.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Business Bay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Urus Black — five seats, from AED 2,200 a day, no deposit. The usual canal-residence car.",
+          "G63 AMG Gray — five seats, from AED 1,500 a day, no deposit. Client arrival without supercar money.",
+          "Brabus Rocket 900 Gray — from AED 2,000 a day, five seats, deposit required. When the brief is presence on the canal.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Downtown hotels near the Burj are a different pin. DIFC and Gate Avenue are a different pin. A two-seat Ferrari for an evening after the meeting is the Roma from AED 2,100 or the F8 from AED 2,500 — book it for the hotel, not a board pack in the boot.",
+      },
+      {
+        type: "h2",
+        text: "Handover at the tower",
+      },
+      {
+        type: "p",
+        text: "Share the tower name, bay, and meeting time. Security often wants the driver’s name in advance. Handover is at the entrance or podium, not in a basement that a G63 or Rocket cannot enter. Weekday mornings take extra minutes. Urban limits around the canal are commonly 60–80 km/h. Salik is billed after the hire.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, tower pin, and named drivers.",
+          "Business Bay vs Downtown vs DIFC. They are three drop-offs.",
+          "Deposit status. Urus and G63 can be no-deposit. The Rocket 900 needs a deposit.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a luxury car to Business Bay?",
+            answer:
+              "Yes. Share the tower name and any visitor registration. The driver’s name can be sent ahead when security asks.",
+          },
+          {
+            question: "Which car is best for a Business Bay meeting?",
+            answer:
+              "Most meeting-day bookings are the gray G63 from AED 1,500 a day or the black Urus from AED 2,200. Book the Rocket 900 from AED 2,000 a day when the arrival is the point.",
+          },
+          {
+            question: "Is Business Bay the same as Downtown delivery?",
+            answer:
+              "No. Downtown covers Burj Khalifa and Dubai Mall hotels. Business Bay is canal residences and office towers. DIFC is Gate Avenue. Tell us which pin you need.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "ferrari-rental-dubai",
     title: "Ferrari Rental in Dubai",
     excerpt:
