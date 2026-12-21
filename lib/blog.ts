@@ -42,6 +42,270 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "porsche-rental-dubai",
+    title: "Porsche Rental in Dubai",
+    excerpt:
+      "Rent a Porsche in Dubai from AED 2,500 a day. Self-drive matte black 911 GT3 with hotel or DXB handover — two seats, deposit, age 25+.",
+    category: "supercars",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTime: 6,
+    image: "/blog/porsche-rental-dubai.webp",
+    imageAlt:
+      "Matte black Porsche 911 GT3 for self-drive rental in Dubai",
+    relatedCarSlugs: [
+      "porsche-911-gt3-black-matte",
+      "ferrari-roma-red",
+      "lamborghini-huracan-evo-coupe-red",
+    ],
+    featured: false,
+    keywords: [
+      "Porsche rental Dubai",
+      "rent Porsche Dubai",
+      "911 GT3 hire Dubai",
+      "Porsche self-drive Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Fame Luxury rents one Porsche in Dubai: the matte black 911 GT3 from AED 2,500 a day. Self-drive only. Hotel, villa, or DXB handover. You drive it. You return it. It is not for sale. Two seats, a security deposit, and drivers 25 or older.",
+      },
+      {
+        type: "h2",
+        text: "When to book the GT3",
+      },
+      {
+        type: "ul",
+        items: [
+          "Porsche 911 GT3 matte black — 510 hp, two seats, from AED 2,500 a day. Deposit required, age 25+.",
+          "A quieter two-seat GT is the Ferrari Roma from AED 2,100 a day.",
+          "A V10 silhouette at a similar daily rate is the Huracán EVO Coupe from AED 2,200 a day.",
+        ],
+      },
+      {
+        type: "p",
+        text: "The GT3 is the car when you want a Porsche badge and a track-spec 911, not a five-seat SUV. Five seats without the GT3 money is the G63 from AED 1,500, no deposit, or the Urus from AED 2,200, also no deposit.",
+      },
+      {
+        type: "h2",
+        text: "Where it is delivered",
+      },
+      {
+        type: "p",
+        text: "The GT3 sits easier in Downtown, DIFC, and Marina valet than a G-Class. Share the pin on WhatsApp. At handover we walk through cameras, drive modes, and fuel. Salik is billed after the hire. Speed cameras are automatic. Keep the first hour calm — this is not a launch-control clip on Sheikh Zayed Road.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel or DXB pin, and named drivers.",
+          "Mileage and the security deposit. The GT3 is not a no-deposit car.",
+          "Passport, licence, and an International Driving Permit when the licence is not in English.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Porsche to rent in Dubai?",
+            answer:
+              "The 911 GT3 on this fleet starts from AED 2,500 a day. Rates are a guide. Mileage and the deposit are confirmed on WhatsApp.",
+          },
+          {
+            question: "Can tourists rent a Porsche in Dubai?",
+            answer:
+              "Yes, self-drive, from age 25. Bring a passport, licence, and an IDP when the licence is not in English. Hotel or DXB handover is available.",
+          },
+          {
+            question: "Is Porsche rental in Dubai no-deposit?",
+            answer:
+              "No. The GT3 needs a security deposit. The no-deposit cars are the Urus, G63, and Yukon Denali.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dubai-hills-luxury-car-rental",
+    title: "Luxury Car Rental in Dubai Hills",
+    excerpt:
+      "Yukon Denali, Urus, or G63 delivered to Dubai Hills villas, the mall, and the golf community. Gated handover and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTime: 6,
+    image: "/blog/dubai-hills-luxury-car-rental.webp",
+    imageAlt:
+      "Black GMC Yukon Denali for Dubai Hills Estate luxury car rental",
+    relatedCarSlugs: [
+      "gmc-yukon-denali-black",
+      "lamborghini-urus-black-2021",
+      "mercedes-g63-gray",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Dubai Hills",
+      "Dubai Hills Estate car hire",
+      "Yukon delivery Dubai Hills",
+      "G63 villa rental Dubai Hills",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Dubai Hills Estate is a gated golf and villa community, not Downtown and not the Marina. Fame Luxury delivers a self-drive Yukon Denali, black Urus, or gray G63 to the community gate or the villa. You drive the mall, the club, or the school run. You return the car.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Dubai Hills",
+      },
+      {
+        type: "ul",
+        items: [
+          "GMC Yukon Denali Black — seven seats, from AED 1,000 a day, no deposit. Family villas and luggage.",
+          "Urus Black — five seats, from AED 2,200 a day, no deposit. When the arrival is part of the brief.",
+          "G63 AMG Gray — five seats, from AED 1,500 a day, no deposit. Client days and golf-club drop-offs.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A two-seat Ferrari does not suit a Hills villa week. Book the Roma or F8 for Downtown or City Walk evenings, not for seven passengers and golf bags.",
+      },
+      {
+        type: "h2",
+        text: "Gated handover",
+      },
+      {
+        type: "p",
+        text: "Share the community, cluster, and gate. Security often wants the driver’s name in advance. Handover is at the gate or the villa driveway, not a height-limited basement. Urban limits inside the community are commonly 40–60 km/h. Salik starts once you leave for Sheikh Mohammed Bin Zayed Road or Al Khail.",
+      },
+      {
+        type: "h2",
+        text: "What to send on WhatsApp",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, the exact gate or villa pin, and named drivers.",
+          "Seat count. Seven seats is the Yukon. Five seats is the Urus or G63.",
+          "Dubai Hills vs Downtown vs Business Bay. They are three drop-offs.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a car to Dubai Hills Estate?",
+            answer:
+              "Yes. Share the community gate and any visitor registration. The Yukon, Urus, and gray G63 are the cars listed for this area.",
+          },
+          {
+            question: "Which car is best for a Dubai Hills villa?",
+            answer:
+              "Most villa bookings are the Yukon Denali from AED 1,000 a day when you need seven seats. Book the G63 from AED 1,500 or the Urus from AED 2,200 when five seats are enough.",
+          },
+          {
+            question: "Is Dubai Hills the same as Downtown delivery?",
+            answer:
+              "No. Downtown covers Burj Khalifa and Dubai Mall hotels. Dubai Hills is the gated golf community. Tell us which pin you need.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "bluewaters-luxury-car-rental",
+    title: "Luxury Car Rental on Bluewaters Island",
+    excerpt:
+      "Huracán Spyder, silver Urus, or white G63 delivered to Caesars Palace and Bluewaters residences. Island handover and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-21",
+    updatedAt: "2026-12-21",
+    readTime: 6,
+    image: "/blog/bluewaters-luxury-car-rental.webp",
+    imageAlt:
+      "Blue Lamborghini Huracán EVO Spyder for Bluewaters Island rental",
+    relatedCarSlugs: [
+      "lamborghini-huracan-evo-spyder-blue",
+      "lamborghini-urus-silver-2022",
+      "mercedes-g63-white",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental Bluewaters",
+      "Caesars Palace Dubai car hire",
+      "Spyder rental Bluewaters Island",
+      "G63 delivery Ain Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Bluewaters sits off JBR with Caesars Palace and the Ain Dubai waterfront. It is not JBR and not the Marina — the pin is on the island. Fame Luxury hands over a self-drive Huracán EVO Spyder, silver Urus, or white G63 at the hotel entrance or residence drop-off. You drive the short hop to The Walk or the Palm. You return the car.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for Bluewaters",
+      },
+      {
+        type: "ul",
+        items: [
+          "Huracán EVO Spyder — from AED 2,600 a day. The open-top car for October to April and the island-to-JBR stretch.",
+          "Urus Silver — five seats, from AED 2,200 a day, no deposit. Hotel arrival with luggage.",
+          "G63 AMG White — five seats, from AED 1,500 a day, no deposit. Villa-style presence without a Lamborghini badge.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A two-seat Ferrari for an evening after the hotel is the Roma from AED 2,100 or the F8 from AED 2,500 — book it if you do not need a boot. The Palm and JBR are next door but they are different pins.",
+      },
+      {
+        type: "h2",
+        text: "Island handover",
+      },
+      {
+        type: "p",
+        text: "Share the hotel name or residence tower. Height-limited ramps are common — a G63 or Urus waits at the entrance. At handover we cover the Spyder roof, cameras, and fuel. The bridge and island roads are typically 40–60 km/h and camera-covered. Salik is billed after the hire.",
+      },
+      {
+        type: "h2",
+        text: "What to send on WhatsApp",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, Caesars or the residence pin, and named drivers.",
+          "Whether you also need DXB the same day.",
+          "Bluewaters vs JBR vs Marina. They are three drop-offs.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a car to Bluewaters Island?",
+            answer:
+              "Yes. Share the hotel or residence pin. The Spyder, silver Urus, and white G63 are the cars listed for this island.",
+          },
+          {
+            question: "Is Bluewaters the same as JBR delivery?",
+            answer:
+              "No. JBR is The Walk on the mainland. Bluewaters is the island off JBR, including Caesars Palace. Tell us which pin you need.",
+          },
+          {
+            question: "Which car is best for Caesars Palace Dubai?",
+            answer:
+              "Most hotel bookings are the white G63 from AED 1,500 a day or the silver Urus from AED 2,200. Book the Spyder from AED 2,600 a day for open-top weather.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "lamborghini-rental-dubai",
     title: "Lamborghini Rental in Dubai",
     excerpt:
