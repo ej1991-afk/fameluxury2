@@ -42,6 +42,270 @@ export const categorySeo: Record<
 
 export const blogPosts: BlogPost[] = [
   {
+    slug: "mercedes-rental-dubai",
+    title: "Mercedes Rental in Dubai",
+    excerpt:
+      "Rent a Mercedes-Benz G63 in Dubai from AED 1,500 a day, no deposit, or step up to Brabus G-Class from AED 1,800 and Rocket 900 from AED 2,000.",
+    category: "guides",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readTime: 6,
+    image: "/blog/mercedes-rental-dubai.webp",
+    imageAlt:
+      "Gray Mercedes-Benz G63 AMG for self-drive rental in Dubai",
+    relatedCarSlugs: [
+      "mercedes-g63-gray",
+      "brabus-g-blue-carbon",
+      "brabus-rocket-900-gray",
+    ],
+    featured: false,
+    keywords: [
+      "Mercedes rental Dubai",
+      "rent Mercedes Dubai",
+      "G63 hire Dubai",
+      "Mercedes G-Class rental Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "Fame Luxury rents Mercedes-Benz G-Class cars in Dubai as self-drive only: the G63 AMG from AED 1,500 a day with no deposit, the Brabus G-Class from AED 1,800, and the Brabus Rocket 900 from AED 2,000. Hotel, villa, or DXB handover. You drive it. You return it. Nothing on this fleet is for sale.",
+      },
+      {
+        type: "h2",
+        text: "Which Mercedes to book",
+      },
+      {
+        type: "ul",
+        items: [
+          "G63 AMG — five seats, from AED 1,500 a day, no deposit. Six colours on the fleet.",
+          "Brabus G-Class Blue / Black Carbon — five seats, from AED 1,800 a day. Deposit required.",
+          "Brabus Rocket 900 Gray — five seats, from AED 2,000 a day. Deposit required. When the arrival is the point.",
+        ],
+      },
+      {
+        type: "p",
+        text: "A Lamborghini SUV at five seats is the Urus from AED 2,200, also no deposit. Seven seats is the Yukon Denali from AED 1,000. Two seats is a Ferrari or the 911 GT3 — not a G-Class.",
+      },
+      {
+        type: "h2",
+        text: "Where it is delivered",
+      },
+      {
+        type: "p",
+        text: "The G63 is the usual hotel, villa, Downtown, DIFC, and DXB car. Height-limited ramps are common — we wait at the entrance. Share the pin on WhatsApp. At handover we walk through cameras, drive modes, and fuel. Salik is billed after the hire. Speed cameras are automatic.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, hotel or DXB pin, and named drivers.",
+          "Deposit status. The G63 can be no-deposit. Brabus cars need a deposit.",
+          "Passport, licence, and an International Driving Permit when the licence is not in English.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "How much is a Mercedes to rent in Dubai?",
+            answer:
+              "The G63 AMG starts from AED 1,500 a day, the Brabus G-Class from AED 1,800, and the Rocket 900 from AED 2,000. Rates are a guide. Mileage and deposit status are confirmed on WhatsApp.",
+          },
+          {
+            question: "Can tourists rent a Mercedes G63 in Dubai?",
+            answer:
+              "Yes, self-drive. Bring a passport, licence, and an IDP when the licence is not in English. Hotel or DXB handover is available.",
+          },
+          {
+            question: "Is Mercedes rental in Dubai no-deposit?",
+            answer:
+              "The G63 can be no-deposit. The Brabus G-Class and Rocket 900 need a security deposit.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "city-walk-luxury-car-rental",
+    title: "Luxury Car Rental at City Walk",
+    excerpt:
+      "Ferrari Roma, F8 Tributo, or black G63 delivered to City Walk hotels and residences. Open-air district handover and which car to book.",
+    category: "dubai-tips",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readTime: 6,
+    image: "/blog/city-walk-luxury-car-rental.webp",
+    imageAlt:
+      "Red Ferrari Roma for City Walk luxury car rental in Dubai",
+    relatedCarSlugs: [
+      "ferrari-roma-red",
+      "ferrari-f8-tributo-red",
+      "mercedes-g63-black",
+    ],
+    featured: false,
+    keywords: [
+      "luxury car rental City Walk",
+      "Ferrari rental City Walk Dubai",
+      "G63 delivery City Walk",
+      "City Walk supercar hire",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "City Walk is the open-air district between Downtown and Jumeirah, not Dubai Mall and not Beach Road. Fame Luxury delivers a self-drive Ferrari Roma, F8 Tributo, or black G63 to the hotel or residence. You drive the evening. You return the car.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for City Walk",
+      },
+      {
+        type: "ul",
+        items: [
+          "Ferrari Roma Red — two seats, from AED 2,100 a day. The quieter GT for hotel valet.",
+          "Ferrari F8 Tributo Red — two seats, from AED 2,500 a day. 720 hp when the brief is a supercar.",
+          "G63 AMG Black — five seats, from AED 1,500 a day, no deposit. Dinner with more than two people.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Downtown hotels near the Burj are a different pin. Jumeirah Beach Road is a different pin. A Lamborghini SUV for the same five seats is the Urus from AED 2,200.",
+      },
+      {
+        type: "h2",
+        text: "Hotel and residence handover",
+      },
+      {
+        type: "p",
+        text: "Share the hotel name or residence pin. Height-limited ramps are common — a G63 waits at the entrance. At handover we cover cameras, drive modes, and fuel. Streets around City Walk are typically 40–60 km/h and camera-covered. Salik is billed after the hire.",
+      },
+      {
+        type: "h2",
+        text: "What to send on WhatsApp",
+      },
+      {
+        type: "ul",
+        items: [
+          "Dates, the exact hotel or residence, and named drivers.",
+          "City Walk vs Downtown vs Jumeirah. They are three drop-offs.",
+          "Seat count. Two seats is a Ferrari. Five seats is the G63.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a car to City Walk?",
+            answer:
+              "Yes. Share the hotel or residence pin. The Roma, F8 Tributo, and black G63 are the cars listed for this district.",
+          },
+          {
+            question: "Is City Walk the same as Downtown delivery?",
+            answer:
+              "No. Downtown covers Burj Khalifa and Dubai Mall hotels. City Walk is the open-air district between Downtown and Jumeirah. Tell us which pin you need.",
+          },
+          {
+            question: "Which car is best for City Walk?",
+            answer:
+              "Most evening bookings are the Ferrari Roma from AED 2,100 a day. Book the black G63 from AED 1,500 a day when you need five seats.",
+          },
+        ],
+      },
+    ],
+  },
+  {
+    slug: "dwc-airport-luxury-car-rental",
+    title: "Luxury Car Rental at DWC Airport",
+    excerpt:
+      "Skip the ordinary Al Maktoum transfer. Fame Luxury can hand over a Yukon, G63, or Urus at DWC so you self-drive to the hotel. Flight timing, documents, and rates.",
+    category: "rental-advice",
+    author: "Fame Luxury Editorial",
+    publishedAt: "2026-12-22",
+    updatedAt: "2026-12-22",
+    readTime: 6,
+    image: "/blog/dwc-airport-luxury-car-rental.webp",
+    imageAlt:
+      "Black GMC Yukon Denali for DWC Al Maktoum airport luxury car handover",
+    relatedCarSlugs: [
+      "gmc-yukon-denali-black",
+      "mercedes-g63-white",
+      "lamborghini-urus-black-2021",
+    ],
+    featured: false,
+    keywords: [
+      "DWC luxury car rental",
+      "Al Maktoum airport car hire",
+      "G63 delivery DWC",
+      "Yukon rental DWC Dubai",
+    ],
+    content: [
+      {
+        type: "p",
+        text: "DWC is Al Maktoum International, not DXB. It is a quieter airport handover. Fame Luxury can meet an approved arrival with a self-drive Yukon Denali, white G63, or black Urus so you skip the ordinary transfer and keep the same car for the stay. Share the flight number and terminal when you book.",
+      },
+      {
+        type: "h2",
+        text: "Which car to book for DWC",
+      },
+      {
+        type: "ul",
+        items: [
+          "GMC Yukon Denali Black — seven seats, from AED 1,000 a day, no deposit. Families and luggage after a long-haul.",
+          "G63 AMG White — five seats, from AED 1,500 a day, no deposit. The usual hotel-arrival SUV.",
+          "Urus Black — five seats, from AED 2,200 a day, no deposit. When the arrival is part of the brief.",
+        ],
+      },
+      {
+        type: "p",
+        text: "Two-seat Ferraris and the 911 GT3 are a poor first car off a long-haul with bags. Book those for a hotel day, not the terminal. DXB is a different airport and a different pin.",
+      },
+      {
+        type: "h2",
+        text: "Handover at Al Maktoum",
+      },
+      {
+        type: "p",
+        text: "Documents are checked before landing: passport, licence, and an IDP when the licence is not in English. Share the flight number so we time the meet. Handover is at the terminal on request, not a city depot. You drive to the hotel. Salik starts on the roads into Dubai. Speed cameras are automatic.",
+      },
+      {
+        type: "h2",
+        text: "What to confirm before you pay",
+      },
+      {
+        type: "ul",
+        items: [
+          "Flight number, terminal, and named drivers.",
+          "DWC vs DXB. They are two airports.",
+          "Seat count and deposit status. Yukon, G63, and Urus can be no-deposit.",
+        ],
+      },
+      {
+        type: "faq",
+        items: [
+          {
+            question: "Can Fame Luxury deliver a luxury car to DWC?",
+            answer:
+              "Yes, on request. Share the flight number and terminal. The Yukon, white G63, and Urus are the cars listed for this airport.",
+          },
+          {
+            question: "Is DWC the same as DXB delivery?",
+            answer:
+              "No. DXB is Dubai International. DWC is Al Maktoum International. Tell us which airport you land at.",
+          },
+          {
+            question: "Which car is best after landing at DWC?",
+            answer:
+              "Most arrivals book the Yukon from AED 1,000 a day for seven seats or the white G63 from AED 1,500 a day for five. Book the Urus from AED 2,200 a day when you want a Lamborghini SUV from the terminal.",
+          },
+        ],
+      },
+    ],
+  },
+  {
     slug: "porsche-rental-dubai",
     title: "Porsche Rental in Dubai",
     excerpt:
